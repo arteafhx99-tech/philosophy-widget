@@ -1,15 +1,15 @@
 {
-  "original": "When we judge that two and two are four, we are not making a judgement about our thoughts, but about all actual or possible couples.",
-  "english": "When we judge that two and two are four, we are not making a judgement about our thoughts, but about all actual or possible couples.",
-  "chinese": "当我们判断二加二等于四时，我们不是在对我们的思想作判断，而是在对所有实际或可能的对象作判断。",
-  "author": "Bertrand Russell",
-  "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
-  "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+  "original": "if a public authority, or even a private person, sees any one evidently preparing to commit a crime, they are not bound to look on inactive until the crime is committed, but may interfere to prevent it",
+  "english": "if a public authority, or even a private person, sees any one evidently preparing to commit a crime, they are not bound to look on inactive until the crime is committed, but may interfere to prevent it",
+  "chinese": "如果公共权威或甚至私人明显看到有人准备犯罪，他们不必袖手旁观直到犯罪发生，而可以干预以防止犯罪",
+  "author": "John Stuart Mill",
+  "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+  "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "罗素在此论述中揭示了数学命题的普遍性与客观性。他强调，判断“二加二等于四”并非对主体自身思想状态的反思，而是对外部实际或可能存在的对象关系的陈述。这一观点反映了罗素的逻辑实证主义倾向，即真理的基础在于对客观事实的描述而非主观认识的把握。误读此句可能会将其理解为单纯的心理事实或观念的评判，而忽视了数学判断的广泛适用性和跨主观性的逻辑结构。罗素此言旨在明确数学作为知识体系，其命题的有效性不是依赖于个体思想的变动，而是依赖于对可能对象的普遍属性的揭示。",
+  "note": "这段论述出自约翰·斯图尔特·密尔的《论自由》，反映了他对个人自由与社会干预界限的思考。密尔主张，在保护社会整体利益和防止严重伤害时，公共权威甚至私人个体有权干预，阻止犯罪的发生，而非被动等待结果。这与他“伤害原则”密切相关，即自由的限度在于不伤害他人。然而，文本中“显然准备犯罪”的判断标准颇具争议，可能导致权力滥用或过度干预，成为限制个人自由的借口。读者若忽视密尔对证据确凿和权利保护的严格要求，可能误解其为支持任意干预。因此，理解密尔观点时，需结合其对自由与责任的平衡论述，防范“不作为的罪行预防”被曲解为“不当干涉”。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-11-11",
-  "updated_at": "2026-11-29T18:50:06.403927+08:00",
-  "slot": "2026-11-29-evening",
-  "note_generated_at": "2026-11-29T18:50:06.403927+08:00"
+  "verified_at": "2026-11-10",
+  "updated_at": "2026-11-30T04:42:45.558423+08:00",
+  "slot": "2026-11-30-morning",
+  "note_generated_at": "2026-11-30T04:42:45.558423+08:00"
 }
