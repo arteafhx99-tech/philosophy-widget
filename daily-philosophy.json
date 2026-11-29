@@ -1,15 +1,15 @@
 {
-  "original": "The POWER of a Man, (to take it Universally,) is his present means, to obtain some future apparent Good.",
-  "english": "The POWER of a Man, (to take it Universally,) is his present means, to obtain some future apparent Good.",
-  "chinese": "人的权力（普遍而言）是他当前获得某种未来明显利益的手段。",
-  "author": "Thomas Hobbes",
-  "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
-  "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+  "original": "When we judge that two and two are four, we are not making a judgement about our thoughts, but about all actual or possible couples.",
+  "english": "When we judge that two and two are four, we are not making a judgement about our thoughts, but about all actual or possible couples.",
+  "chinese": "当我们判断二加二等于四时，我们不是在对我们的思想作判断，而是在对所有实际或可能的对象作判断。",
+  "author": "Bertrand Russell",
+  "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
+  "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "霍布斯在此将“权力”定义为个体当前所拥有的手段，用以获取未来显现的利益。这一定义体现了他对人类行为动机和社会关系的理性分析视角，强调权力并非抽象的地位或权威，而是具体的能力和资源的体现，服务于个体的利益追求。语境中，霍布斯试图说明个体在自然状态下，为了生存和福利，会竞争和积累各种“权力”，以确保自己能占有未来的“善”（good）。重要的是，“未来善”是“明显”的，意味着权力的追求基于理性计算和预见，而非盲目冲动。误读可能是将权力解读为纯粹的暴力或统治工具，而忽视霍布斯强调的权力与利益目标之间的功能关系。该观点奠定了后来社会契约论中关于权力、利益和安全三者关系的基础。",
+  "note": "罗素在此论述中强调数学判断的客观性，指出“二加二等于四”的命题并非对思维内容的反思，而是对现实中所有实际或可能对象的一种普遍判断。这体现了他对逻辑原子主义的倾向，即数学和逻辑命题具有普遍适用性和客观真理性，超越了主观意识的限制。此处的思想语境是在澄清认识论中的真理性质，反对将数学命题视为仅仅关于个人观念或语言符号的陈述。误读可能发生在将数学真理简单理解为心理现象，忽视其指涉客观世界的属性，从而否认了数学与逻辑判断的普遍有效性。罗素的论述因此提醒我们，数学判断是一种涵盖所有相关实体的客观陈述，而非仅仅是主观的认知过程。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-11-09",
-  "updated_at": "2026-11-29T04:40:39.193082+08:00",
-  "slot": "2026-11-29-morning",
-  "note_generated_at": "2026-11-29T04:40:39.193082+08:00"
+  "verified_at": "2026-11-11",
+  "updated_at": "2026-11-29T13:00:16.734100+08:00",
+  "slot": "2026-11-29-evening",
+  "note_generated_at": "2026-11-29T13:00:16.734100+08:00"
 }
