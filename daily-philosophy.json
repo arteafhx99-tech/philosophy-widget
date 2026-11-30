@@ -1,15 +1,15 @@
 {
-  "original": "if a public authority, or even a private person, sees any one evidently preparing to commit a crime, they are not bound to look on inactive until the crime is committed, but may interfere to prevent it",
-  "english": "if a public authority, or even a private person, sees any one evidently preparing to commit a crime, they are not bound to look on inactive until the crime is committed, but may interfere to prevent it",
-  "chinese": "如果公共权威或甚至私人明显看到有人准备犯罪，他们不必袖手旁观直到犯罪发生，而可以干预以防止犯罪",
-  "author": "John Stuart Mill",
-  "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
-  "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+  "original": "It will be seen that no sentence can be made up without at least one word which denotes a universal.",
+  "english": "It will be seen that no sentence can be made up without at least one word which denotes a universal.",
+  "chinese": "可以看出，没有至少一个表示普遍性的词，就无法组成句子。",
+  "author": "Bertrand Russell",
+  "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
+  "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "这段论述出自约翰·斯图尔特·密尔的《论自由》，反映了他对个人自由与社会干预界限的思考。密尔主张，在保护社会整体利益和防止严重伤害时，公共权威甚至私人个体有权干预，阻止犯罪的发生，而非被动等待结果。这与他“伤害原则”密切相关，即自由的限度在于不伤害他人。然而，文本中“显然准备犯罪”的判断标准颇具争议，可能导致权力滥用或过度干预，成为限制个人自由的借口。读者若忽视密尔对证据确凿和权利保护的严格要求，可能误解其为支持任意干预。因此，理解密尔观点时，需结合其对自由与责任的平衡论述，防范“不作为的罪行预防”被曲解为“不当干涉”。",
+  "note": "罗素在此论断中强调句子构成中普遍性的不可或缺性，反映了他对语言与逻辑结构的深刻分析。所谓“普遍性”，即语言中表达普遍概念的词汇，这与罗素在逻辑哲学中对“类”和“属性”问题的探讨密切相关。句子作为陈述真假的单位，必须包含能够广泛指涉多重个体的元素，否则无法形成具普遍意义的命题。其思想语境源自对传统形而上学中普遍问题的逻辑重构，旨在揭示语言表达与世界结构之间的关系。然而，若误读为“所有词都必须是普遍词”，则忽视了句中也可含指个别词，导致对罗素意图的曲解。正确理解需辨析罗素关于普遍词在语句构成中的核心地位，而非将其等同于句中所有词的特质。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-11-10",
-  "updated_at": "2026-11-30T04:42:45.558423+08:00",
-  "slot": "2026-11-30-morning",
-  "note_generated_at": "2026-11-30T04:42:45.558423+08:00"
+  "verified_at": "2026-11-12",
+  "updated_at": "2026-11-30T13:12:45.706514+08:00",
+  "slot": "2026-11-30-evening",
+  "note_generated_at": "2026-11-30T13:12:45.706514+08:00"
 }
