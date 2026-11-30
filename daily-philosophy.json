@@ -1,15 +1,15 @@
 {
-  "original": "It will be seen that no sentence can be made up without at least one word which denotes a universal.",
-  "english": "It will be seen that no sentence can be made up without at least one word which denotes a universal.",
-  "chinese": "可以看出，没有至少一个表示普遍性的词，就无法组成句子。",
-  "author": "Bertrand Russell",
-  "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
-  "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+  "original": "Nature hath made men so equall, in the faculties of body, and mind; as that though there bee found one man sometimes manifestly stronger in body, or of quicker mind then another; yet when all is reckoned together, the difference between man, and man, is not so considerable",
+  "english": "Nature hath made men so equall, in the faculties of body, and mind; as that though there bee found one man sometimes manifestly stronger in body, or of quicker mind then another; yet when all is reckoned together, the difference between man, and man, is not so considerable",
+  "chinese": "自然使人在身体和心智能力上大致平等，虽然有时有人体力更强或思维更快，但总体差异并不显著。",
+  "author": "Thomas Hobbes",
+  "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+  "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "罗素在《哲学问题》中指出，没有至少一个表示普遍性的词，就无法组成句子，这一论断反映了他对语言与逻辑结构的深刻洞察。普遍性词汇如“所有人”或“某物”承载着对事物共性的表达，是构建判断和推理的基础。罗素的观点植根于逻辑分析哲学传统，强调语言的形式结构决定了其表达能力，尤其在哲学论证中不可或缺。此处“普遍性”不仅指词汇的泛指性质，也隐含了对概念抽象化和逻辑范畴的要求。若误解为所有句子必须含有明确的普遍量词，可能忽视了隐含的逻辑普遍性或具体语境中的特殊用法，导致对罗素哲学意图的狭隘理解。正确把握应关注句子背后普遍性概念的逻辑作用，而非字面词汇的限定。",
+  "note": "霍布斯在《利维坦》中提出，人类在身体和心智能力上本质上是平等的，尽管个体间存在体力或智力的差异，但这种差异不足以显著区分人与人之间的根本地位。这一观点反映了霍布斯对自然状态的理解，即人在自然状态下因平等而导致普遍的不安全感和竞争，从而形成社会契约以保障秩序。此处“平等”并非绝对同质，而是一种功能上的近似，强调没有谁天生占据绝对优势。误读可能出现在将此观点理解为彻底均质化个体能力，忽视了霍布斯对差异存在的承认及其后续对政治权威产生的辩护。理解这段话应结合霍布斯对人性的悲观心理与权力动力的整体框架，避免简化为纯粹的人类能力均等论。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-11-12",
-  "updated_at": "2026-11-30T19:08:26.604547+08:00",
-  "slot": "2026-11-30-evening",
-  "note_generated_at": "2026-11-30T19:08:26.604547+08:00"
+  "verified_at": "2026-11-14",
+  "updated_at": "2026-12-01T04:41:18.108363+08:00",
+  "slot": "2026-12-01-morning",
+  "note_generated_at": "2026-12-01T04:41:18.108363+08:00"
 }
