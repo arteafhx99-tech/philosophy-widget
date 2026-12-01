@@ -1,15 +1,15 @@
 {
-  "original": "The maxims are, first, that the individual is not accountable to society for his actions, in so far as these concern the interests of no person but himself.",
-  "english": "The maxims are, first, that the individual is not accountable to society for his actions, in so far as these concern the interests of no person but himself.",
-  "chinese": "第一条准则是，个人对于其行为不对社会负责，只要这些行为仅涉及他自己利益。",
-  "author": "John Stuart Mill",
-  "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
-  "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+  "original": "That which taketh away the reputation of Wisedome, in him that formeth a Religion, or addeth to it when it is allready formed, is the enjoyning of a beliefe of contradictories",
+  "english": "That which taketh away the reputation of Wisedome, in him that formeth a Religion, or addeth to it when it is allready formed, is the enjoyning of a beliefe of contradictories",
+  "chinese": "剥夺智慧声誉的是在形成宗教或对已形成的宗教添加内容时，强制信仰矛盾的信条。",
+  "author": "Thomas Hobbes",
+  "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+  "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "这段引文出自约翰·斯图尔特·密尔的《论自由》，体现了其自由主义核心思想中关于个人自由与社会责任的基本界限。密尔强调，个人只要其行为不伤害他人，便不应受社会的干预或责难，这一原则体现了“自我主义”的自由观。其思想语境是在19世纪工业社会兴起和现代国家权力增强的背景下，密尔试图划定社会权力与个人自由的边界，主张保护个体追求幸福的权利。然而，若过度简单理解为“只要不侵犯他人，个人行为无限自由”，则可能忽略了密尔对“伤害原则”的细致限定及其对公共利益的考量，进而导致对该自由限度的误读，忽视了社会规范与道德约束的复杂互动。",
+  "note": "霍布斯在《利维坦》中指出，智慧的声誉一旦被强制要求信奉自相矛盾的信条，便会受到损害。这句话反映了他对理性和一致性的高度重视。在他看来，宗教作为社会秩序的重要基石，应当基于理性和逻辑的统一，而不是不合理的矛盾信念。强迫信徒接受矛盾信条，不仅削弱了宗教的权威，也玷污了智慧的名声。这一观点揭示了霍布斯对宗教权威与理性关系的复杂态度，强调理性秩序应凌驾于宗教信仰之上。误读该句可能在于将其理解为否定宗教本身，而实际上霍布斯关注的是宗教内部逻辑的合理性和理性的一致性。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-11-09",
-  "updated_at": "2026-12-01T20:05:53.955346+08:00",
-  "slot": "2026-12-01-evening",
-  "note_generated_at": "2026-12-01T20:05:53.955346+08:00"
+  "verified_at": "2026-11-14",
+  "updated_at": "2026-12-02T05:50:32.971616+08:00",
+  "slot": "2026-12-02-morning",
+  "note_generated_at": "2026-12-02T05:50:32.971616+08:00"
 }
