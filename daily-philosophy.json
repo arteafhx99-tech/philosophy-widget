@@ -1,15 +1,15 @@
 {
-  "original": "The Greatest of humane Powers, is that which is compounded of the Powers of most men, united by consent, in one person, Naturall, or civill, that has the use of all their Powers depending on his will; such as is the Power of a Common-wealth",
-  "english": "The Greatest of humane Powers, is that which is compounded of the Powers of most men, united by consent, in one person, Naturall, or civill, that has the use of all their Powers depending on his will; such as is the Power of a Common-wealth",
-  "chinese": "人类最大的权力，是由多数人同意联合于一人之下的权力，无论自然或公民，该人可支配所有人的权力；如一个国家的权力。",
-  "author": "Thomas Hobbes",
-  "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
-  "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+  "original": "For no very good reason, three of these principles have been singled out by tradition under the name of 'Laws of Thought'. They are as follows: (1) _The law of identity_: 'Whatever is, is.' (2) _The law of contradiction_: 'Nothing can both be and not be.' (3) _The law of excluded middle_: 'Everything must either be or not be.'",
+  "english": "For no very good reason, three of these principles have been singled out by tradition under the name of 'Laws of Thought'. They are as follows: (1) _The law of identity_: 'Whatever is, is.' (2) _The law of contradiction_: 'Nothing can both be and not be.' (3) _The law of excluded middle_: 'Everything must either be or not be.'",
+  "chinese": "出于没有很好理由的传统，三条原则被称为‘思维定律’。它们是：(1)同一律：‘存在即存在。’(2)矛盾律：‘无物可同时存在与不存在。’(3)排中律：‘一切事物必为存在或不存在。’",
+  "author": "Bertrand Russell",
+  "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
+  "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "霍布斯在《利维坦》中阐述的这段话，反映了其对主权权力的核心理解。霍布斯认为，最强大的人类权力来源于多数人通过合意，将各自的权力统一托付给某一自然人或政治实体，该实体拥有支配所有人的意志权力。这种权力基于契约，是维持社会秩序、防止无序状态（“自然状态”）的根本保障。其思想语境是17世纪英国内战的社会动荡，强调中央权威的绝对性以实现和平和安全。然而，现代误读可能将此理解为对专制的无条件推崇，忽视了霍布斯强调的“合意”基础与社会契约的双向性质，以及主权为维护公共利益的必要性，而非任意的暴政。此观点为现代国家主权理论奠定基石，强调政治权力的合法性来源于人民的共同委托。",
+  "note": "罗素在此指出，传统上所谓的“思维定律”三原则——同一律、矛盾律与排中律——并无充分合理的理由被特别强调。具体而言，同一律强调任何存在之物自我同一的本质，矛盾律否定了某个命题既成立又不成立的可能，排中律则断言某种命题必然真或假。在哲学史上，这三条原则被视为逻辑和理性思维的基础。然而，罗素的批评提醒我们，这些原则虽然规范精神活动，却并非不可质疑的绝对法则。特别是在现代逻辑和哲学发展过程中，如直觉主义逻辑和模糊逻辑就对排中律提出挑战，显示“存在”与“非存在”的界限并非总是泾渭分明。因此，将这三条原则视为思维不可逾越的铁律，可能掩盖了思想的多样性与复杂性，进而导致对逻辑与现实关系的单一理解与误读。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
   "verified_at": "2026-11-09",
-  "updated_at": "2026-12-02T20:08:31.164131+08:00",
-  "slot": "2026-12-02-evening",
-  "note_generated_at": "2026-12-02T20:08:31.164131+08:00"
+  "updated_at": "2026-12-03T05:52:02.752060+08:00",
+  "slot": "2026-12-03-morning",
+  "note_generated_at": "2026-12-03T05:52:02.752060+08:00"
 }
