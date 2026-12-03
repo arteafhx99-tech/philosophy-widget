@@ -1,15 +1,15 @@
 {
-  "original": "For no very good reason, three of these principles have been singled out by tradition under the name of 'Laws of Thought'. They are as follows: (1) _The law of identity_: 'Whatever is, is.' (2) _The law of contradiction_: 'Nothing can both be and not be.' (3) _The law of excluded middle_: 'Everything must either be or not be.'",
-  "english": "For no very good reason, three of these principles have been singled out by tradition under the name of 'Laws of Thought'. They are as follows: (1) _The law of identity_: 'Whatever is, is.' (2) _The law of contradiction_: 'Nothing can both be and not be.' (3) _The law of excluded middle_: 'Everything must either be or not be.'",
-  "chinese": "出于没有很好理由的传统，三条原则被称为‘思维定律’。它们是：(1)同一律：‘存在即存在。’(2)矛盾律：‘无物可同时存在与不存在。’(3)排中律：‘一切事物必为存在或不存在。’",
+  "original": "It must be admitted, for the reasons already stated, that logical principles are known to us, and cannot be themselves proved by experience, since all proof presupposes them.",
+  "english": "It must be admitted, for the reasons already stated, that logical principles are known to us, and cannot be themselves proved by experience, since all proof presupposes them.",
+  "chinese": "必须承认，基于前述理由，逻辑原则为我们所知，且不能由经验证明，因为所有证明都预设了它们。",
   "author": "Bertrand Russell",
   "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
   "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "罗素在此指出，传统上所谓的“思维定律”三原则——同一律、矛盾律与排中律——并无充分合理的理由被特别强调。具体而言，同一律强调任何存在之物自我同一的本质，矛盾律否定了某个命题既成立又不成立的可能，排中律则断言某种命题必然真或假。在哲学史上，这三条原则被视为逻辑和理性思维的基础。然而，罗素的批评提醒我们，这些原则虽然规范精神活动，却并非不可质疑的绝对法则。特别是在现代逻辑和哲学发展过程中，如直觉主义逻辑和模糊逻辑就对排中律提出挑战，显示“存在”与“非存在”的界限并非总是泾渭分明。因此，将这三条原则视为思维不可逾越的铁律，可能掩盖了思想的多样性与复杂性，进而导致对逻辑与现实关系的单一理解与误读。",
+  "note": "罗素在此论述中强调逻辑原则的先验性质，即它们作为认识的基础，不依赖经验而被我们所知晓。他指出，经验虽能支持具体命题的证明，但所有证明行为必然建立在逻辑原则之上，因此逻辑本身不可能通过经验加以证明。这种观点体现了传统哲学中理性主义的立场，强调逻辑的普遍性和不可证伪性。然而，若将此理解为逻辑完全脱离经验则易陷入误读：实际上，逻辑形式虽先验，但其具体应用和验证仍需结合经验语境。此外，现代逻辑多样化的发展也提醒我们，逻辑体系本身可能具有选择性，非绝对统一。因此，罗素的主张应被视为对逻辑基础性的合理辩护，而非逻辑与经验严格割裂的绝对断言。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
   "verified_at": "2026-11-09",
-  "updated_at": "2026-12-03T05:52:02.752060+08:00",
-  "slot": "2026-12-03-morning",
-  "note_generated_at": "2026-12-03T05:52:02.752060+08:00"
+  "updated_at": "2026-12-03T14:14:41.291712+08:00",
+  "slot": "2026-12-03-evening",
+  "note_generated_at": "2026-12-03T14:14:41.291712+08:00"
 }
