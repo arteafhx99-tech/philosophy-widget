@@ -1,15 +1,15 @@
 {
-  "original": "It must be admitted, for the reasons already stated, that logical principles are known to us, and cannot be themselves proved by experience, since all proof presupposes them.",
-  "english": "It must be admitted, for the reasons already stated, that logical principles are known to us, and cannot be themselves proved by experience, since all proof presupposes them.",
-  "chinese": "必须承认，基于前述理由，逻辑原则为我们所知，且不能由经验证明，因为所有证明都预设了它们。",
-  "author": "Bertrand Russell",
-  "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
-  "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+  "original": "Fear of Death, and Wounds, disposeth to the same; and for the same reason.",
+  "english": "Fear of Death, and Wounds, disposeth to the same; and for the same reason.",
+  "chinese": "对死亡和伤害的恐惧也导致同样的服从，原因相同。",
+  "author": "Thomas Hobbes",
+  "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+  "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "罗斯对于逻辑原则的认识强调了其先验性质，指出逻辑定律并非经验的产物，而是认识和推理的前提条件。这体现了他对知识体系中基础原则非经验性的认同，即所有经验性的证明活动都必须预设逻辑原则作为框架，否则证明本身无法成立。这一观点置于认识论传统中，回应了经验主义者试图通过归纳或经验来论证逻辑法则的企图，强调逻辑为先验真理。然而，这一论断可能被误解为逻辑原则完全脱离经验世界，忽视了逻辑在实际应用中的动态调整和演变。罗斯的立场提醒我们，逻辑不仅是形式工具，更是知识建构的根基，其不可证性的本质源于其作为认知结构前提的地位。",
+  "note": "这段话出自霍布斯的《利维坦》，反映了他对人类行为动机的心理学理解。霍布斯认为，害怕死亡和受伤会使人们趋向于服从某种权威或秩序，因为这两种恐惧本质上相似，均出于对自身安全的追求。在其思想语境中，这种服从不是基于理性或道德，而是出于对生命的保全冲动，从而为强有力的国家权威提供了正当性。可能的误读在于将此服从理解为盲目的臣服或奴性，而忽视了霍布斯对恐惧作为自然本能的剖析，以及他试图通过这一心理基础阐明社会契约和政治秩序的合理性。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-11-09",
-  "updated_at": "2026-12-03T20:16:34.681307+08:00",
-  "slot": "2026-12-03-evening",
-  "note_generated_at": "2026-12-03T20:16:34.681307+08:00"
+  "verified_at": "2026-11-11",
+  "updated_at": "2026-12-04T05:47:51.011738+08:00",
+  "slot": "2026-12-04-morning",
+  "note_generated_at": "2026-12-04T05:47:51.011738+08:00"
 }
