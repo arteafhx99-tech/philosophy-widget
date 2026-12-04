@@ -510,5 +510,70 @@
     "verified": true,
     "verification_method": "exact_match_to_retrieved_public_domain_text",
     "verified_at": "2026-11-14"
+  },
+  {
+    "original": "Secondly, that for such actions as are prejudicial to the interests of others, the individual is accountable and may be subjected either to social or to legal punishments, if society is of opinion that the one or the other is requisite for its protection.",
+    "english": "Secondly, that for such actions as are prejudicial to the interests of others, the individual is accountable and may be subjected either to social or to legal punishments, if society is of opinion that the one or the other is requisite for its protection.",
+    "chinese": "第二条准则是，对于损害他人利益的行为，个人应负责任，且若社会认为必要，可施以社会或法律惩罚。",
+    "author": "John Stuart Mill",
+    "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "original": "For he that Exhorteth, doth not deduce the consequences of what he adviseth to be done, and tye himselfe therein to the rigour of true reasoning; but encourages him he Counselleth, to Action",
+    "english": "For he that Exhorteth, doth not deduce the consequences of what he adviseth to be done, and tye himselfe therein to the rigour of true reasoning; but encourages him he Counselleth, to Action",
+    "chinese": "因为劝告者并不推导他所建议行动的后果，也不将自己束缚于严格的推理，而是鼓励被劝告者采取行动。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "original": "First, that Exhortation and Dehortation, is directed to the Good of him that giveth the Counsell, not of him that asketh it, which is contrary to the duty of a Counsellour",
+    "english": "First, that Exhortation and Dehortation, is directed to the Good of him that giveth the Counsell, not of him that asketh it, which is contrary to the duty of a Counsellour",
+    "chinese": "首先，劝告和劝阻是为了给予建议者自身的利益，而非请求者的利益，这与顾问的职责相悖。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "original": "Secondly, Because the office of a Counsellour, when an action comes into deliberation, is to make manifest the consequences of it, in such manner, as he that is Counselled may be truly and evidently informed",
+    "english": "Secondly, Because the office of a Counsellour, when an action comes into deliberation, is to make manifest the consequences of it, in such manner, as he that is Counselled may be truly and evidently informed",
+    "chinese": "其次，顾问的职责是在行动进入审议时，清楚地揭示其后果，使被劝告者能够真实且明显地了解。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-04"
+  },
+  {
+    "original": "Thirdly, Because the Ability of Counselling proceedeth from Experience, and long study; and no man is presumed to have experience in all those things that to the Administration of a great Common-wealth are necessary to be known",
+    "english": "Thirdly, Because the Ability of Counselling proceedeth from Experience, and long study; and no man is presumed to have experience in all those things that to the Administration of a great Common-wealth are necessary to be known",
+    "chinese": "第三，因为劝告的能力源于经验和长期学习；无人被假定在治理伟大国家所需的所有事务上都具备经验。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-04"
   }
 ]
