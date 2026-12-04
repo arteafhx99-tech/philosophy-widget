@@ -1,15 +1,15 @@
 {
-  "original": "Fear of Death, and Wounds, disposeth to the same; and for the same reason.",
-  "english": "Fear of Death, and Wounds, disposeth to the same; and for the same reason.",
-  "chinese": "对死亡和伤害的恐惧也导致同样的服从，原因相同。",
-  "author": "Thomas Hobbes",
-  "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
-  "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+  "original": "It is a belief that God not only abominates the act of the misbeliever, but will not hold us guiltless if we leave him unmolested.",
+  "english": "It is a belief that God not only abominates the act of the misbeliever, but will not hold us guiltless if we leave him unmolested.",
+  "chinese": "这种信念认为上帝不仅憎恶异教徒的行为，如果我们不去骚扰他，也不会认为我们无罪。",
+  "author": "John Stuart Mill",
+  "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+  "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "这段话出自霍布斯的《利维坦》，反映了他对人类行为动机的心理学理解。霍布斯认为，害怕死亡和受伤会使人们趋向于服从某种权威或秩序，因为这两种恐惧本质上相似，均出于对自身安全的追求。在其思想语境中，这种服从不是基于理性或道德，而是出于对生命的保全冲动，从而为强有力的国家权威提供了正当性。可能的误读在于将此服从理解为盲目的臣服或奴性，而忽视了霍布斯对恐惧作为自然本能的剖析，以及他试图通过这一心理基础阐明社会契约和政治秩序的合理性。",
+  "note": "此段话出自约翰·斯图尔特·密尔的《论自由》，反映了他对于宗教权威与个人自由关系的批判态度。密尔指出，某些宗教信仰不仅谴责异教徒的行为，更要求信徒对其施加干涉，否则也难以自赦。这揭示了权威宗教对个体行为的严格控制，往往超越了个人良知与自由选择的范围。密尔借此强调自由社会中应尊重个人的思想与信仰自由，反对任何形式的强制干预。然而，若仅拘泥于字面理解，可能误以为密尔否认信仰的道德价值，实则他旨在警惕宗教权力对自由的侵蚀，强调自由与多元共存的重要性。此处语境置于19世纪对宗教专制的反思，体现了启蒙思想对个人自由的捍卫。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-11-11",
-  "updated_at": "2026-12-04T05:47:51.011738+08:00",
-  "slot": "2026-12-04-morning",
-  "note_generated_at": "2026-12-04T05:47:51.011738+08:00"
+  "verified_at": "2026-11-09",
+  "updated_at": "2026-12-04T13:06:09.103864+08:00",
+  "slot": "2026-12-04-evening",
+  "note_generated_at": "2026-12-04T13:06:09.103864+08:00"
 }
