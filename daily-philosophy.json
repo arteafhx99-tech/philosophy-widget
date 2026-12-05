@@ -1,15 +1,15 @@
 {
-  "original": "both the cheapness and the good quality of commodities are most effectually provided for by leaving the producers and sellers perfectly free, under the sole check of equal freedom to the buyers",
-  "english": "both the cheapness and the good quality of commodities are most effectually provided for by leaving the producers and sellers perfectly free, under the sole check of equal freedom to the buyers",
-  "chinese": "商品的廉价和优良品质最有效的保障是让生产者和销售者完全自由，同时买家享有同等的自由选择权",
-  "author": "John Stuart Mill",
-  "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
-  "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+  "original": "That which taketh away the reputation of Love, is the being detected of private ends: as when the beliefe they require of others, conduceth or seemeth to conduce to the acquiring of Dominion, Riches, Dignity, or secure Pleasure, to themselves onely, or specially",
+  "english": "That which taketh away the reputation of Love, is the being detected of private ends: as when the beliefe they require of others, conduceth or seemeth to conduce to the acquiring of Dominion, Riches, Dignity, or secure Pleasure, to themselves onely, or specially",
+  "chinese": "剥夺爱的声誉的是被发现有私利：当他们要求他人信仰的内容，导致或似乎导致他们自己独享统治、财富、尊严或安乐时。",
+  "author": "Thomas Hobbes",
+  "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+  "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "这段话出自约翰·斯图尔特·密尔的《论自由》，体现了其对自由市场与个人自由的深刻信任。密尔主张，生产者和销售者若享有充分的自由，不受不合理限制，再加上消费者同样拥有自由选择的权利，就能通过市场竞争机制自然实现商品的廉价与优良品质。这种观点根植于他对自由意志和个人选择的尊重，强调自由市场中“看不见的手”作用的有效性。然而，若忽视市场可能出现的信息不对称、垄断或消费者选择能力不足等问题，容易误解为完全放任自流即能自我调节，忽视了必要的社会规制。在理解密尔思想时，应注意他虽认为自由至关重要，但并非绝对放任，而是强调自由与合理竞争的结合。",
+  "note": "霍布斯在《利维坦》中指出，爱的声誉受到侵蚀，正是因为其背后隐藏了私利动机。这里的“爱”并非单纯的情感，而是在政治和社会关系中的一种信任或依赖。当这种信任被揭示为服务于某些个人独占的统治、财富、尊严或安乐时，爱的纯洁性便失去了正当性。这反映了霍布斯关于人性自利性的基本假设，即人们的行为往往受私利驱动，哪怕表面上是为了公共利益。这段话警示我们对爱的认知应警惕伪装的动机，避免将个人私利误解为无私的爱。若忽视此点，易导致对爱的理想化误读，忽略其社会权力结构中的复杂性。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-11-10",
-  "updated_at": "2026-12-05T10:16:47.674664+08:00",
-  "slot": "2026-12-05-morning",
-  "note_generated_at": "2026-12-05T10:16:47.674664+08:00"
+  "verified_at": "2026-11-14",
+  "updated_at": "2026-12-05T21:05:17.639884+08:00",
+  "slot": "2026-12-05-evening",
+  "note_generated_at": "2026-12-05T21:05:17.639884+08:00"
 }
