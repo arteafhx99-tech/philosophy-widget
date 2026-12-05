@@ -1,15 +1,15 @@
 {
-  "original": "That which taketh away the reputation of Love, is the being detected of private ends: as when the beliefe they require of others, conduceth or seemeth to conduce to the acquiring of Dominion, Riches, Dignity, or secure Pleasure, to themselves onely, or specially",
-  "english": "That which taketh away the reputation of Love, is the being detected of private ends: as when the beliefe they require of others, conduceth or seemeth to conduce to the acquiring of Dominion, Riches, Dignity, or secure Pleasure, to themselves onely, or specially",
-  "chinese": "剥夺爱的声誉的是被发现有私利：当他们要求他人信仰的内容，导致或似乎导致他们自己独享统治、财富、尊严或安乐时。",
-  "author": "Thomas Hobbes",
-  "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
-  "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+  "original": "The relation of resemblance, therefore, must be a true universal.",
+  "english": "The relation of resemblance, therefore, must be a true universal.",
+  "chinese": "因此，相似关系必须是真正的普遍性。",
+  "author": "Bertrand Russell",
+  "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
+  "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "霍布斯在《利维坦》中指出，爱的声誉受到侵蚀，正是因为其背后隐藏了私利动机。这里的“爱”并非单纯的情感，而是在政治和社会关系中的一种信任或依赖。当这种信任被揭示为服务于某些个人独占的统治、财富、尊严或安乐时，爱的纯洁性便失去了正当性。这反映了霍布斯关于人性自利性的基本假设，即人们的行为往往受私利驱动，哪怕表面上是为了公共利益。这段话警示我们对爱的认知应警惕伪装的动机，避免将个人私利误解为无私的爱。若忽视此点，易导致对爱的理想化误读，忽略其社会权力结构中的复杂性。",
+  "note": "罗素在《哲学问题》中提出“相似关系必须是真正的普遍性”这一观点，植根于他对普遍性问题的逻辑分析传统。这里，“相似关系”不仅指具体事物间的表面相似，而是指一种抽象的、可被普遍认知和表达的关系。罗素通过强调相似关系的普遍性，试图解决经验主义中关于如何认识及归纳共性的难题，反对将普遍性仅仅视为名称或心理习惯的观点。需要注意的是，若将“相似关系”理解为单纯感官印象的相似，可能导致误读，忽视了罗素关于形式逻辑和集合论中普遍性客观存在的强调。此处的“真正的普遍性”是一种哲学意义上的存在方式，超越具体事物之上，具备逻辑和认知上的稳定性。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-11-14",
-  "updated_at": "2026-12-05T21:05:17.639884+08:00",
-  "slot": "2026-12-05-evening",
-  "note_generated_at": "2026-12-05T21:05:17.639884+08:00"
+  "verified_at": "2026-11-12",
+  "updated_at": "2026-12-06T02:42:01.002204+08:00",
+  "slot": "2026-12-06-morning",
+  "note_generated_at": "2026-12-06T02:42:01.002204+08:00"
 }
