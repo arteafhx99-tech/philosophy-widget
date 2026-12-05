@@ -575,5 +575,70 @@
     "verified": true,
     "verification_method": "exact_match_to_retrieved_public_domain_text",
     "verified_at": "2026-12-04"
+  },
+  {
+    "original": "Law in generall, is not Counsell, but Command; nor a Command of any man to any man; but only of him, whose Command is addressed to one formerly obliged to obey him.",
+    "english": "Law in generall, is not Counsell, but Command; nor a Command of any man to any man; but only of him, whose Command is addressed to one formerly obliged to obey him.",
+    "chinese": "法律总体上不是建议，而是命令；且不是任何人对任何人的命令，而仅是对先前有义务服从者的命令。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "original": "The Legislator in all Common-wealths, is only the Soveraign, be he one Man, as in a Monarchy, or one Assembly of men, as in a Democracy, or Aristocracy.",
+    "english": "The Legislator in all Common-wealths, is only the Soveraign, be he one Man, as in a Monarchy, or one Assembly of men, as in a Democracy, or Aristocracy.",
+    "chinese": "所有国家的立法者只有主权者，无论他是一人（如君主制），还是一群人（如民主或贵族制）。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "original": "The Soveraign of a Common-wealth, be it an Assembly, or one Man, is not subject to the Civill Lawes.",
+    "english": "The Soveraign of a Common-wealth, be it an Assembly, or one Man, is not subject to the Civill Lawes.",
+    "chinese": "国家的主权者，无论是议会还是个人，不受民法约束。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "original": "The Law of Nature, and the Civill Law, contain each other, and are of equall extent.",
+    "english": "The Law of Nature, and the Civill Law, contain each other, and are of equall extent.",
+    "chinese": "自然法与民法相互包含，且范围相等。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-05"
+  },
+  {
+    "original": "Law was brought into the world for nothing else, but to limit the naturall liberty of particular men, in such manner, as they might not hurt, but assist one another, and joyn together against a common Enemy.",
+    "english": "Law was brought into the world for nothing else, but to limit the naturall liberty of particular men, in such manner, as they might not hurt, but assist one another, and joyn together against a common Enemy.",
+    "chinese": "法律的产生无他，唯为限制个人的自然自由，使其不伤害他人，反而互助并联合对抗共同敌人。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-05"
   }
 ]
