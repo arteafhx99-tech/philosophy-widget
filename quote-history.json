@@ -273,5 +273,10 @@
     "slot": "2026-12-06-evening",
     "original": "The fact is that, in simple mathematical judgements such as 'two and two are four', and also in many judgements of logic, we can know the general proposition without inferring it from instances",
     "author": "Bertrand Russell"
+  },
+  {
+    "slot": "2026-12-07-morning",
+    "original": "Thus the statement 'two and two are four' deals exclusively with universals, and therefore may be known by anybody who is acquainted with the universals concerned and can perceive the relation between them which the statement asserts.",
+    "author": "Bertrand Russell"
   }
 ]

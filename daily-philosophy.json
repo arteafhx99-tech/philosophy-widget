@@ -1,15 +1,15 @@
 {
-  "original": "The fact is that, in simple mathematical judgements such as 'two and two are four', and also in many judgements of logic, we can know the general proposition without inferring it from instances",
-  "english": "The fact is that, in simple mathematical judgements such as 'two and two are four', and also in many judgements of logic, we can know the general proposition without inferring it from instances",
-  "chinese": "事实是，在诸如“二加二等于四”这样的简单数学判断中，以及许多逻辑判断中，我们可以在不从实例推断的情况下知道一般命题。",
+  "original": "Thus the statement 'two and two are four' deals exclusively with universals, and therefore may be known by anybody who is acquainted with the universals concerned and can perceive the relation between them which the statement asserts.",
+  "english": "Thus the statement 'two and two are four' deals exclusively with universals, and therefore may be known by anybody who is acquainted with the universals concerned and can perceive the relation between them which the statement asserts.",
+  "chinese": "因此，“二加二等于四”的陈述专门处理普遍性，因此任何熟悉相关普遍性并能感知其关系的人都能知道该命题。",
   "author": "Bertrand Russell",
   "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
   "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "罗素在《哲学问题》中指出，某些数学和逻辑命题的认知方式不同于经验归纳，强调这些一般性命题的认知不依赖于对具体实例的观察或归纳推理。这揭示了理性认识的特点，即通过直观或分析理性直接把握普遍真理，而非仅凭经验叠加。这一观点反映了理性主义传统中“先验知识”的思想，与经验主义强调知识源于感官经验形成鲜明对比。需要注意的是，罗素并非否认经验在知识形成中的作用，而是强调了数学和逻辑判断的特殊地位，避免将所有知识混同为经验归纳所得，防止对理性知识的误读或简单化理解。",
+  "note": "罗素在此论述中将数学命题“二加二等于四”视为关于普遍性的陈述，强调其认知的普遍可达性。这反映了他对数学知识客观性和普遍性的强调，即数学命题并非依赖个别经验或主观感受，而是基于普遍的概念及其之间的关系。罗素认为，只要个体理解了所涉普遍概念（如“二”、“四”及其加法关系），便可认识该命题的真理。这一观点属于分析哲学传统，强调逻辑和语言的清晰性，反对模糊的心理主义解释。然而，可能存在将此看作数学知识纯粹源于概念直观的误读，而忽视了罗素对逻辑基础和形式证明的重视。总的来说，这段话体现了罗素追求严格知识基础的哲学姿态，以及他对普遍性知识的理性把握。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-11-10",
-  "updated_at": "2026-12-06T21:01:15.978348+08:00",
-  "slot": "2026-12-06-evening",
-  "note_generated_at": "2026-12-06T21:01:15.978348+08:00"
+  "verified_at": "2026-11-13",
+  "updated_at": "2026-12-07T02:37:22.031439+08:00",
+  "slot": "2026-12-07-morning",
+  "note_generated_at": "2026-12-07T02:37:22.031439+08:00"
 }
