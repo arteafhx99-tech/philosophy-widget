@@ -1,15 +1,15 @@
 {
-  "original": "The relation of resemblance, therefore, must be a true universal.",
-  "english": "The relation of resemblance, therefore, must be a true universal.",
-  "chinese": "因此，相似关系必须是真正的普遍性。",
+  "original": "The fact is that, in simple mathematical judgements such as 'two and two are four', and also in many judgements of logic, we can know the general proposition without inferring it from instances",
+  "english": "The fact is that, in simple mathematical judgements such as 'two and two are four', and also in many judgements of logic, we can know the general proposition without inferring it from instances",
+  "chinese": "事实是，在诸如“二加二等于四”这样的简单数学判断中，以及许多逻辑判断中，我们可以在不从实例推断的情况下知道一般命题。",
   "author": "Bertrand Russell",
   "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
   "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "罗素在《哲学的问题》中提出“相似关系必须是真正的普遍性”，反映了他对普遍性问题的关注。这里的“相似关系”指不同对象之间的共性联系，而“真正的普遍性”意味着这种关系独立于具体事物而存在，具有客观性。该观点表明罗素试图解决传统形而上学中普遍性与个别性之争，主张普遍性不应仅仅是语言或心灵的产物，而是客观存在的实体。然而，若将其简单理解为普遍性仅仅是一般类属关系，可能会忽视罗素对关系本身的实体化处理，以及他试图通过逻辑分析克服传统唯名论和唯实体论的僵局。因此，理解罗素此处观点需置于其逻辑实证主义倾向的哲学语境中，避免将其等同于传统形而上学中的普遍概念。",
+  "note": "罗素在《哲学问题》中指出，某些数学和逻辑命题的认知方式不同于经验归纳，强调这些一般性命题的认知不依赖于对具体实例的观察或归纳推理。这揭示了理性认识的特点，即通过直观或分析理性直接把握普遍真理，而非仅凭经验叠加。这一观点反映了理性主义传统中“先验知识”的思想，与经验主义强调知识源于感官经验形成鲜明对比。需要注意的是，罗素并非否认经验在知识形成中的作用，而是强调了数学和逻辑判断的特殊地位，避免将所有知识混同为经验归纳所得，防止对理性知识的误读或简单化理解。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-11-12",
-  "updated_at": "2026-12-06T09:30:38.154504+08:00",
-  "slot": "2026-12-06-morning",
-  "note_generated_at": "2026-12-06T09:30:38.154504+08:00"
+  "verified_at": "2026-11-10",
+  "updated_at": "2026-12-06T21:01:15.978348+08:00",
+  "slot": "2026-12-06-evening",
+  "note_generated_at": "2026-12-06T21:01:15.978348+08:00"
 }
