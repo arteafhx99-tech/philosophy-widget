@@ -1,15 +1,15 @@
 {
-  "original": "The Soveraign of a Common-wealth, be it an Assembly, or one Man, is not subject to the Civill Lawes.",
-  "english": "The Soveraign of a Common-wealth, be it an Assembly, or one Man, is not subject to the Civill Lawes.",
-  "chinese": "国家的主权者，无论是议会还是个人，不受民法约束。",
+  "original": "Hereby it is manifest, that during the time men live without a common Power to keep them all in awe, they are in that condition which is called Warre; and such a warre, as is of every man, against every man",
+  "english": "Hereby it is manifest, that during the time men live without a common Power to keep them all in awe, they are in that condition which is called Warre; and such a warre, as is of every man, against every man",
+  "chinese": "由此显明，当人们生活在没有共同权力使其敬畏的状态时，他们处于所谓的战争状态，即人人相争的战争。",
   "author": "Thomas Hobbes",
   "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
   "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "霍布斯在这段话中强调国家主权的至高无上，指出无论是集体议会还是个人作为主权者，都不受民法的制约。这一观点反映了其政治哲学中对绝对主权的核心主张，旨在维护国家权力的统一和稳定，防止内部分裂或权力被个人法律所绑架。这里的“民法”指的是普通公民间的法律规范，而主权者超越于此，拥有制定和解释法律的终极权力。若误解为主权者可以为所欲为、超越一切道德和自然法则，则忽视了霍布斯在《利维坦》中对社会契约和公共安全的关注。他主张主权者权力虽大，但目的是保障和平与秩序，避免“自然状态”的混乱。因此，这句话应放在霍布斯关于主权绝对性与国家权威合法性的整体理论框架中理解。",
+  "note": "霍布斯在《利维坦》中提出的“人人相争的战争状态”揭示了无政府状态下人类社会的基本困境：缺乏共同权力的约束，个体之间必然陷入相互敌对和竞争的境地。这一思想背景源自霍布斯对人性和社会契约的哲学考察，他认为人类出于自保本能，会在无保障的环境中陷入“所有人对所有人的战争”，进而推动人们寻求权威力量以维持秩序和和平。该论述常被误读为人性本恶或永恒的暴力冲突，而实际意指无政府状态下理性个体为避免混乱必须建立主权力量。因此，霍布斯的核心强调并非人类必然残暴，而是公共权威对于社会稳定的不可或缺。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-12-05",
-  "updated_at": "2026-12-07T22:52:46.044190+08:00",
-  "slot": "2026-12-07-evening",
-  "note_generated_at": "2026-12-07T22:52:46.044190+08:00"
+  "verified_at": "2026-11-14",
+  "updated_at": "2026-12-08T07:41:42.340054+08:00",
+  "slot": "2026-12-08-morning",
+  "note_generated_at": "2026-12-08T07:41:42.340054+08:00"
 }
