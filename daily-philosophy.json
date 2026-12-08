@@ -1,15 +1,11 @@
 {
-  "original": "Thus all truths involve universals, and all knowledge of truths involves acquaintance with universals.",
-  "english": "Thus all truths involve universals, and all knowledge of truths involves acquaintance with universals.",
-  "chinese": "因此，所有真理都涉及普遍性，所有对真理的认识都涉及对普遍性的认识。",
-  "author": "Bertrand Russell",
-  "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
-  "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
-  "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "罗素在《哲学问题》中提出“所有真理都涉及普遍性，所有对真理的认识都涉及对普遍性的认识”这一观点，体现了他对哲学中普遍性问题的关注。在哲学传统中，普遍性是指超越个别事物，普遍适用的性质或概念。罗素认为真理不仅仅关乎个别事实，更根植于普遍性结构中。这一立场与他对逻辑和分析哲学的信奉密切相关，强调通过对普遍性的分析能够揭示知识的基础。然而，误读可能在于将此观点简单理解为“真理必须是普遍命题”，忽略了罗素对具体事实与普遍性之间复杂关系的辩证处理。实际上，他并非否认个别事实的重要性，而是指出真理的普遍性成分对认识至关重要，为哲学认识论提供了逻辑和形式的支点。",
-  "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-11-12",
-  "updated_at": "2026-12-08T23:16:53.049083+08:00",
-  "slot": "2026-12-08-evening",
-  "note_generated_at": "2026-12-08T23:16:53.049083+08:00"
+  "original": "Aufklärung ist der Ausgang des Menschen aus seiner selbst verschuldeten Unmündigkeit.",
+  "english": "Enlightenment is the human being’s emergence from his self-incurred minority.",
+  "chinese": "启蒙是人摆脱其自我招致的未成年状态。",
+  "author": "Immanuel Kant",
+  "source": "Beantwortung der Frage: Was ist Aufklärung? (1784), opening; AA VIII, 35",
+  "note": "康德在这段著名的论述中将“启蒙”定义为人类自我摆脱“自我招致的未成年状态”的过程。这里的“未成年”并非生理年龄上的不成熟，而是指理智上的依赖与懦弱，即人们因惧怕独立思考而依赖他人指导的状态。康德强调，启蒙的核心在于个体勇于使用自己的理性，不再盲目服从权威或习俗，这是一种自我解放的体现。然而，若将这一定义简单理解为个人主义或完全否定传统，则可能误解了康德的意图。他并不主张无序的自由，而是理性自律下的成熟自主。此外，启蒙亦是一个渐进过程，需要社会条件的支持和自由表达的环境，单靠个体意志难以实现。此语境凸显了启蒙不仅是知识层面的觉醒，更是一种道德和政治自觉。",
+  "updated_at": "2026-12-09T05:50:11.593769+08:00",
+  "slot": "2026-12-09-morning",
+  "note_generated_at": "2026-12-09T05:50:11.593769+08:00"
 }
