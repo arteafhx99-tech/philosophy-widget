@@ -666,5 +666,70 @@
     "verified": true,
     "verification_method": "exact_match_to_retrieved_public_domain_text",
     "verified_at": "2026-12-06"
+  },
+  {
+    "original": "Another Division Of Law Again, of Positive Lawes some are Humane, some Divine; And of Humane positive lawes, some are Distributive, some Penal.",
+    "english": "Another Division Of Law Again, of Positive Lawes some are Humane, some Divine; And of Humane positive lawes, some are Distributive, some Penal.",
+    "chinese": "法律的另一种划分是，实定法中有些是人法，有些是神法；在人法中，有些是分配法，有些是刑罚法。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-08"
+  },
+  {
+    "original": "For though every one ought to be informed of the Punishments ordained beforehand for their transgression; neverthelesse the Command is not addressed to the Delinquent, (who cannot be supposed will faithfully punish himselfe,) but to publique Ministers appointed to see the Penalty executed.",
+    "english": "For though every one ought to be informed of the Punishments ordained beforehand for their transgression; neverthelesse the Command is not addressed to the Delinquent, (who cannot be supposed will faithfully punish himselfe,) but to publique Ministers appointed to see the Penalty executed.",
+    "chinese": "虽然每个人都应被告知其违法行为预先规定的惩罚，但命令并非针对违法者（他们不可能自我忠实惩罚），而是针对被指派执行惩罚的公职人员。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-08"
+  },
+  {
+    "original": "Faith of Supernaturall Law, is not a fulfilling, but only an assenting to the same; and not a duty that we exhibite to God, but a gift which God freely giveth to whom he pleaseth; as also Unbelief is not a breach of any of his Lawes; but a rejection of them all, except the Lawes Naturall.",
+    "english": "Faith of Supernaturall Law, is not a fulfilling, but only an assenting to the same; and not a duty that we exhibite to God, but a gift which God freely giveth to whom he pleaseth; as also Unbelief is not a breach of any of his Lawes; but a rejection of them all, except the Lawes Naturall.",
+    "chinese": "对超自然法的信仰不是履行义务，而仅是对其的同意；这不是我们对神的责任，而是神自由赐予他所愿者的恩赐；不信不是违反他的任何法则，而是拒绝除自然法之外的所有法则。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-08"
+  },
+  {
+    "original": "I conclude therefore, that in all things not contrary to the Morall Law, (that is to say, to the Law of Nature,) all Subjects are bound to obey that for divine Law, which is declared to be so, by the Lawes of the Common-wealth.",
+    "english": "I conclude therefore, that in all things not contrary to the Morall Law, (that is to say, to the Law of Nature,) all Subjects are bound to obey that for divine Law, which is declared to be so, by the Lawes of the Common-wealth.",
+    "chinese": "因此我得出结论，在所有不违背道德法（即自然法）的事物中，所有臣民都必须服从由国法宣布为神圣法的法律。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-08"
+  },
+  {
+    "original": "Thus this sort of self-evidence is an absolute guarantee of truth.",
+    "english": "Thus this sort of self-evidence is an absolute guarantee of truth.",
+    "chinese": "因此，这种自明性是对真理的绝对保证。",
+    "author": "Bertrand Russell",
+    "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
+    "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-08"
   }
 ]
