@@ -1,15 +1,15 @@
 {
-  "original": "Law in generall, is not Counsell, but Command; nor a Command of any man to any man; but only of him, whose Command is addressed to one formerly obliged to obey him.",
-  "english": "Law in generall, is not Counsell, but Command; nor a Command of any man to any man; but only of him, whose Command is addressed to one formerly obliged to obey him.",
-  "chinese": "法律总体上不是建议，而是命令；且不是任何人对任何人的命令，而仅是对先前有义务服从者的命令。",
-  "author": "Thomas Hobbes",
-  "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
-  "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+  "original": "liberty consists in doing what one desires, and he does not desire to fall into the river",
+  "english": "liberty consists in doing what one desires, and he does not desire to fall into the river",
+  "chinese": "自由就是做自己想做的事，而他并不想落入河中",
+  "author": "John Stuart Mill",
+  "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+  "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "托马斯·霍布斯在《利维坦》中指出，法律本质上不是建议或忠告，而是具有权威的命令。这一定义强调法律的强制性和权威性，区别于普通的建议或劝告。霍布斯进一步限定，法律命令并非任意个人发出给他人的指令，而是由具有主权权威者发布，针对那些因社会契约或政治安排而有义务服从该权威的人。这体现了霍布斯关于主权绝对权威的理论基础，即法律的效力依赖于服从关系的存在。误读该段可能在于将“法律”理解为广义的社会规范或道德建议，忽视了霍布斯意图强调法律作为政治权威体现的强制力和服从义务的重要性。此处反映了霍布斯以国家权威为核心构建社会秩序的思想语境。",
+  "note": "这段引文体现了约翰·斯图尔特·密尔关于自由的核心思想，即自由应被理解为按照自己的愿望行事的能力。密尔强调个体的自由权在于行动的自主选择，而非外在强制或限制。然而，将自由简单地等同于“做自己想做的事”可能导致误解。这里的“愿望”并非盲目的冲动，而是在理性和自我约束下形成的合理愿望。此外，“他并不想落入河中”这一例子旨在说明，人们通常会避免自我伤害的行为，体现了理性选择对自由的限定。因此，该论述并非放任个人随心所欲，而是在尊重个体意愿的同时，强调理性反思和自我保护机制，是密尔自由观中“理性自我支配”的重要部分。误读容易忽略这一理性限制，从而将自由误解为绝对的随意行为。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-12-05",
-  "updated_at": "2026-12-09T12:34:03.423213+08:00",
-  "slot": "2026-12-09-evening",
-  "note_generated_at": "2026-12-09T12:34:03.423213+08:00"
+  "verified_at": "2026-11-10",
+  "updated_at": "2026-12-10T01:43:58.900429+08:00",
+  "slot": "2026-12-10-morning",
+  "note_generated_at": "2026-12-10T01:43:58.900429+08:00"
 }
