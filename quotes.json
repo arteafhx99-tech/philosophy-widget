@@ -731,5 +731,70 @@
     "verified": true,
     "verification_method": "exact_match_to_retrieved_public_domain_text",
     "verified_at": "2026-12-08"
+  },
+  {
+    "original": "acquaintance with a thing does not logically involve a knowledge of its relations",
+    "english": "acquaintance with a thing does not logically involve a knowledge of its relations",
+    "chinese": "对一件事物的认识并不必然包含对其关系的知识",
+    "author": "Bertrand Russell",
+    "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
+    "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-09"
+  },
+  {
+    "original": "we cannot prove that the universe as a whole forms a single harmonious system such as Hegel believes that it forms",
+    "english": "we cannot prove that the universe as a whole forms a single harmonious system such as Hegel believes that it forms",
+    "chinese": "我们无法证明宇宙整体构成黑格尔所信仰的单一和谐系统",
+    "author": "Bertrand Russell",
+    "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
+    "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-09"
+  },
+  {
+    "original": "logic, instead of being, as formerly, the bar to possibilities, has become the great liberator of the imagination",
+    "english": "logic, instead of being, as formerly, the bar to possibilities, has become the great liberator of the imagination",
+    "chinese": "逻辑不再像以前那样限制可能性，而是成为想象力的伟大解放者",
+    "author": "Bertrand Russell",
+    "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
+    "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-09"
+  },
+  {
+    "original": "The abstract truth gets the concrete illustration; the concrete illustration finds its proper foundation in a series of abstract inquiries.",
+    "english": "The abstract truth gets the concrete illustration; the concrete illustration finds its proper foundation in a series of abstract inquiries.",
+    "chinese": "抽象的真理获得具体的说明；具体的说明在一系列抽象的探究中找到其适当的基础。",
+    "author": "John Stuart Mill",
+    "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-09"
+  },
+  {
+    "original": "It is possible that logically the individual is prior to the State; historically and in the order of Nature, the State is prior to the individual.",
+    "english": "It is possible that logically the individual is prior to the State; historically and in the order of Nature, the State is prior to the individual.",
+    "chinese": "逻辑上个人可能先于国家；但从历史和自然秩序来看，国家先于个人。",
+    "author": "John Stuart Mill",
+    "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-09"
   }
 ]

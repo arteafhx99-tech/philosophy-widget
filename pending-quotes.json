@@ -205,5 +205,32 @@
     "status": "needs_review",
     "reason": "Exact quotation not found in retrieved text",
     "discovered_at": "2026-12-06"
+  },
+  {
+    "original": "philosophical knowledge, if what has been said above is true, does not differ essentially from scientific knowledge",
+    "author": "Bertrand Russell",
+    "source": "The Problems of Philosophy",
+    "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "status": "needs_review",
+    "reason": "Exact quotation not found in retrieved text",
+    "discovered_at": "2026-12-09"
+  },
+  {
+    "original": "the essential characteristic of philosophy, which makes it a study distinct from science, is criticism",
+    "author": "Bertrand Russell",
+    "source": "The Problems of Philosophy",
+    "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "status": "needs_review",
+    "reason": "Exact quotation not found in retrieved text",
+    "discovered_at": "2026-12-09"
+  },
+  {
+    "original": "The ideal of individual freedom is not the ideal of Socialism, just as that invocation of governmental aid to which the Socialist resorts is not consistent with the theory of laisser-faire.",
+    "author": "John Stuart Mill",
+    "source": "On Liberty",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "status": "needs_review",
+    "reason": "Exact quotation not found in retrieved text",
+    "discovered_at": "2026-12-09"
   }
 ]
