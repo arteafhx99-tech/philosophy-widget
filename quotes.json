@@ -796,5 +796,70 @@
     "verified": true,
     "verification_method": "exact_match_to_retrieved_public_domain_text",
     "verified_at": "2026-12-09"
+  },
+  {
+    "original": "The claim of the individual to be heard, to say what he likes, to do what he likes, to live as he likes, is absolutely necessary, not only for the variety of elements without which life is poor, but also for the hope of a future age.",
+    "english": "The claim of the individual to be heard, to say what he likes, to do what he likes, to live as he likes, is absolutely necessary, not only for the variety of elements without which life is poor, but also for the hope of a future age.",
+    "chinese": "个人要求被听见，说自己喜欢的话，做自己喜欢的事，过自己喜欢的生活，是绝对必要的，不仅为了生活中缺少这些元素会变得贫乏，也为了未来时代的希望。",
+    "author": "John Stuart Mill",
+    "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-10"
+  },
+  {
+    "original": "The subject of this Essay is not the so-called Liberty of the Will, so unfortunately opposed to the misnamed doctrine of Philosophical Necessity; but Civil, or Social Liberty: the nature and limits of the power which can be legitimately exercised by society over the individual.",
+    "english": "The subject of this Essay is not the so-called Liberty of the Will, so unfortunately opposed to the misnamed doctrine of Philosophical Necessity; but Civil, or Social Liberty: the nature and limits of the power which can be legitimately exercised by society over the individual.",
+    "chinese": "本文的主题不是所谓的意志自由，这一概念不幸地与被误称为哲学必然论的学说相对立；而是民事或社会自由：即社会对个人可以合法行使的权力的性质和界限。",
+    "author": "John Stuart Mill",
+    "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-10"
+  },
+  {
+    "original": "For of them that are the first movers in the disturbance of Common-wealth, (which can never happen without a Civill Warre,) very few are left alive long enough, to see their new Designes established",
+    "english": "For of them that are the first movers in the disturbance of Common-wealth, (which can never happen without a Civill Warre,) very few are left alive long enough, to see their new Designes established",
+    "chinese": "对于那些最初搅乱国家的人（这永远不会没有内战发生），很少有人能活得足够久，看到他们的新设计得以实现。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-10"
+  },
+  {
+    "original": "And those that deceive upon hope of not being observed, do commonly deceive themselves, (the darknesse in which they believe they lye hidden, being nothing else but their own blindnesse;)",
+    "english": "And those that deceive upon hope of not being observed, do commonly deceive themselves, (the darknesse in which they believe they lye hidden, being nothing else but their own blindnesse;)",
+    "chinese": "那些希望不被发现而欺骗他人的人，通常也欺骗了自己，（他们认为自己隐藏的黑暗不过是他们自己的盲目）。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-10"
+  },
+  {
+    "original": "Of all Passions, that which enclineth men least to break the Lawes, is Fear.",
+    "english": "Of all Passions, that which enclineth men least to break the Lawes, is Fear.",
+    "chinese": "在所有激情中，最不倾向于使人违法的是恐惧。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-10"
   }
 ]
