@@ -1,15 +1,15 @@
 {
-  "original": "liberty consists in doing what one desires, and he does not desire to fall into the river",
-  "english": "liberty consists in doing what one desires, and he does not desire to fall into the river",
-  "chinese": "自由就是做自己想做的事，而他并不想落入河中",
-  "author": "John Stuart Mill",
-  "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
-  "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+  "original": "For seeing all formed Religion, is founded at first, upon the faith which a multitude hath in some one person, whom they believe not only to be a wise man, and to labour to procure their happiness, but also to be a holy man, to whom God himselfe vouchsafeth to declare his will supernaturally;",
+  "english": "For seeing all formed Religion, is founded at first, upon the faith which a multitude hath in some one person, whom they believe not only to be a wise man, and to labour to procure their happiness, but also to be a holy man, to whom God himselfe vouchsafeth to declare his will supernaturally;",
+  "chinese": "因为所有成形的宗教最初都是建立在大众对某个人的信仰之上，他们相信此人不仅是一个智慧的人，努力为他们谋求幸福，而且是一个圣人，上帝亲自赐予他以超自然的方式宣示其旨意。",
+  "author": "Thomas Hobbes",
+  "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+  "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "这段话反映了约翰·斯图尔特·密尔在《论自由》中对自由的理解：自由即个人按照自身意愿行事的能力。密尔强调自由并非无拘无束的放纵，而是基于理性和意愿的选择。从“自由就是做自己想做的事，而他并不想落入河中”来看，自由的边界并非外在强制，而是个体自身的愿望和理性判断。这里提醒我们避免误解为自由意味着随心所欲或不受任何约束；相反，自由须建立在对自我利益和安全的合理考量之上。这种思想语境下，自由既是行动的自主权，也是理性自制的体现，有助于理解密尔关于个人权利与社会规范的平衡理念。",
+  "note": "这段话出自霍布斯的《利维坦》，体现了他对宗教起源的社会心理解释。霍布斯认为，所有有组织的宗教都基于群众对某位被视为圣人之人的信任，这个人不仅具备智慧且致力于人民幸福，更被认为获得了神的超自然启示。此观点反映了霍布斯唯物主义和社会契约论的视角，将宗教视为建立社会秩序的工具，而非纯粹的神秘实体知识。需要注意的是，霍布斯并非否认宗教的信仰价值，而是强调其权威基础来自对领袖个体的信任，这可能被误解为他贬低宗教的精神意义。实际上，他旨在揭示宗教权威与政治权威的关联，进而探讨社会稳定的根本。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-11-10",
-  "updated_at": "2026-12-10T08:42:46.232194+08:00",
-  "slot": "2026-12-10-morning",
-  "note_generated_at": "2026-12-10T08:42:46.232194+08:00"
+  "verified_at": "2026-11-13",
+  "updated_at": "2026-12-10T16:44:33.325821+08:00",
+  "slot": "2026-12-10-evening",
+  "note_generated_at": "2026-12-10T16:44:33.325821+08:00"
 }
