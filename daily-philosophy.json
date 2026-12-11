@@ -1,15 +1,15 @@
 {
-  "original": "I conclude therefore, that in all things not contrary to the Morall Law, (that is to say, to the Law of Nature,) all Subjects are bound to obey that for divine Law, which is declared to be so, by the Lawes of the Common-wealth.",
-  "english": "I conclude therefore, that in all things not contrary to the Morall Law, (that is to say, to the Law of Nature,) all Subjects are bound to obey that for divine Law, which is declared to be so, by the Lawes of the Common-wealth.",
-  "chinese": "因此我得出结论，在所有不违背道德法（即自然法）的事物中，所有臣民都必须服从由国法宣布为神圣法的法律。",
+  "original": "Thirdly, Because the Ability of Counselling proceedeth from Experience, and long study; and no man is presumed to have experience in all those things that to the Administration of a great Common-wealth are necessary to be known",
+  "english": "Thirdly, Because the Ability of Counselling proceedeth from Experience, and long study; and no man is presumed to have experience in all those things that to the Administration of a great Common-wealth are necessary to be known",
+  "chinese": "第三，因为劝告的能力源于经验和长期学习；无人被假定在治理伟大国家所需的所有事务上都具备经验。",
   "author": "Thomas Hobbes",
   "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
   "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "霍布斯在这段论述中强调了自然法与国法之间的关系，认为道德法即自然法是最高的准则，而国家法律在不违背自然法的前提下，赋予某些法律以“神圣法”的地位，要求臣民服从。此观点体现了霍布斯政治哲学中“社会契约”与“主权绝对”的核心思想：国家法律通过主权者的权威得以确立，确保公共秩序，而臣民的服从是合法的，前提是法律不违背自然法的普遍理性原则。可能的误读在于将霍布斯视为无条件支持君权神授，忽视了他对自然法的强调和法律合理性的限制。实际上，霍布斯并非主张盲目服从，而是提出了法律应符合自然法的道德规范，体现理性与权威的结合。",
+  "note": "此段引文出自霍布斯的《利维坦》，体现了他对治理国家所需知识与能力本质的理解。霍布斯指出，劝告的能力根植于经验和长期学习，强调了实践与反复思考的重要性。这一观点反映出霍布斯对政治权威和行政机构专业性的关注，即没有任何个人能够全面掌握治理大国所需的各类知识和经验，彰显了政治决策的复杂性与分工必要性。他旨在证明集权权威或强有力的行政机构的合理性，以协调多样化的经验和知识，从而维护国家秩序。误读时，可能会将其理解为悲观地否定个体智慧的价值，忽视了霍布斯对知识累积与团队协作的认可。实际上，这一论述透露出他对现实政治经验的深刻洞察，主张以制度保障整体治理效能。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-12-08",
-  "updated_at": "2026-12-11T11:08:58.022203+08:00",
-  "slot": "2026-12-11-morning",
-  "note_generated_at": "2026-12-11T11:08:58.022203+08:00"
+  "verified_at": "2026-12-04",
+  "updated_at": "2026-12-11T17:59:14.721664+08:00",
+  "slot": "2026-12-11-evening",
+  "note_generated_at": "2026-12-11T17:59:14.721664+08:00"
 }
