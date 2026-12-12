@@ -1,15 +1,15 @@
 {
-  "original": "Hence we must admit that the relation, like the terms it relates, is not dependent upon thought, but belongs to the independent world which thought apprehends but does not create.",
-  "english": "Hence we must admit that the relation, like the terms it relates, is not dependent upon thought, but belongs to the independent world which thought apprehends but does not create.",
-  "chinese": "因此，我们必须承认关系，像它所关联的项一样，不依赖于思想，而属于思想所理解但不创造的独立世界。",
-  "author": "Bertrand Russell",
-  "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
-  "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+  "original": "Desire of Ease, and sensuall Delight, disposeth men to obey a common Power: because by such Desires, a man doth abandon the protection might be hoped for from his own Industry, and labour.",
+  "english": "Desire of Ease, and sensuall Delight, disposeth men to obey a common Power: because by such Desires, a man doth abandon the protection might be hoped for from his own Industry, and labour.",
+  "chinese": "对安逸和感官享乐的渴望使人们服从共同的权力：因为通过这种欲望，人们放弃了对自身努力和劳动所能期望的保护。",
+  "author": "Thomas Hobbes",
+  "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+  "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "罗素在此论述中强调关系作为现实中独立存在的要素，与关系中的实体同样不依赖于主体思想而存在。这一点体现了他对客观实在的坚守，反对将关系简化为思维的产物或主观构造。此观点植根于分析哲学关于语言与世界对应关系的讨论，即思想作为认知工具，能够把握但无力创造现实中的关系。误读常见于将此理解为唯心主义的否定或机械实在论的拥护，忽视了罗素同时关注逻辑结构与认知过程的复杂性。关系既非纯粹思维现象，也非孤立实体，而是现实世界中的基本存在方式，体现了罗素哲学中对形式与内容、主观与客观二元关系的精细把握。",
+  "note": "此段引自霍布斯《利维坦》，反映出霍布斯关于人性与社会契约的核心思想。霍布斯认为，人类在自然状态下因欲望驱使追求安逸和感官享乐，这种内在的欲望促使个体放弃单独依赖自身劳作所能获得的安全保障，转而服从于一个共同的权力，以换取更为稳定的保护和秩序。这里的“共同权力”即国家主权，是人为避免“战争状态”和混乱的必然产物。误读时容易将霍布斯的观点简化为对欲望的贬低或简单的权威主义拥护，忽视其哲学关注的权力合法性基础及社会稳定的必要性。霍布斯强调的是现实条件下欲望如何促成政治契约，非纯粹道德批判或单一权力崇拜。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-11-12",
-  "updated_at": "2026-12-12T11:07:09.727609+08:00",
-  "slot": "2026-12-12-morning",
-  "note_generated_at": "2026-12-12T11:07:09.727609+08:00"
+  "verified_at": "2026-11-11",
+  "updated_at": "2026-12-12T18:26:10.455625+08:00",
+  "slot": "2026-12-12-evening",
+  "note_generated_at": "2026-12-12T18:26:10.455625+08:00"
 }
