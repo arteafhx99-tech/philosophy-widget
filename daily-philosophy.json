@@ -1,15 +1,15 @@
 {
-  "original": "Desire of Ease, and sensuall Delight, disposeth men to obey a common Power: because by such Desires, a man doth abandon the protection might be hoped for from his own Industry, and labour.",
-  "english": "Desire of Ease, and sensuall Delight, disposeth men to obey a common Power: because by such Desires, a man doth abandon the protection might be hoped for from his own Industry, and labour.",
-  "chinese": "对安逸和感官享乐的渴望使人们服从共同的权力：因为通过这种欲望，人们放弃了对自身努力和劳动所能期望的保护。",
-  "author": "Thomas Hobbes",
-  "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
-  "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+  "original": "That the only purpose for which power can be rightfully exercised over any member of a civilised community, against his will, is to prevent harm to others.",
+  "english": "That the only purpose for which power can be rightfully exercised over any member of a civilised community, against his will, is to prevent harm to others.",
+  "chinese": "权力被正当地行使于任何文明社会成员身上，违背其意愿，其唯一目的就是防止对他人的伤害。",
+  "author": "John Stuart Mill",
+  "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+  "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "此段引自霍布斯《利维坦》，反映出霍布斯关于人性与社会契约的核心思想。霍布斯认为，人类在自然状态下因欲望驱使追求安逸和感官享乐，这种内在的欲望促使个体放弃单独依赖自身劳作所能获得的安全保障，转而服从于一个共同的权力，以换取更为稳定的保护和秩序。这里的“共同权力”即国家主权，是人为避免“战争状态”和混乱的必然产物。误读时容易将霍布斯的观点简化为对欲望的贬低或简单的权威主义拥护，忽视其哲学关注的权力合法性基础及社会稳定的必要性。霍布斯强调的是现实条件下欲望如何促成政治契约，非纯粹道德批判或单一权力崇拜。",
+  "note": "约翰·斯图亚特·密尔在《论自由》中提出的这句名言，准确体现了其自由主义思想的核心——“伤害原则”。密尔主张，文明社会中对个人施加权力必须受到严格限制，唯一合法的理由是为了防止个人行为对他人造成实质性伤害。这一原则旨在保障个人自由与社会秩序之间的平衡，强调个人自主权的重要性，同时也为公共干预划定了界限。需要注意的是，密尔并非鼓励无条件自由，而是反对因“道德”、 “风俗”或“个人不适”而施加的干预。将此理解为对个人自由的绝对放任，或忽视社会责任，均属误读。密尔思想的语境是19世纪中叶逐渐兴起的现代自由主义与功利主义的结合，探讨如何在多元与秩序间寻求公正。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-11-11",
-  "updated_at": "2026-12-12T18:26:10.455625+08:00",
-  "slot": "2026-12-12-evening",
-  "note_generated_at": "2026-12-12T18:26:10.455625+08:00"
+  "verified_at": "2026-12-12",
+  "updated_at": "2026-12-13T03:23:30.389312+08:00",
+  "slot": "2026-12-13-morning",
+  "note_generated_at": "2026-12-13T03:23:30.389312+08:00"
 }
