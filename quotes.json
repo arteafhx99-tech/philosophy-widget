@@ -926,5 +926,70 @@
     "verified": true,
     "verification_method": "exact_match_to_retrieved_public_domain_text",
     "verified_at": "2026-12-11"
+  },
+  {
+    "original": "Thus, if there are to be public neutral objects, which can be in some sense known to many different people, there must be something over and above the private and particular sense-data which appear to various people.",
+    "english": "Thus, if there are to be public neutral objects, which can be in some sense known to many different people, there must be something over and above the private and particular sense-data which appear to various people.",
+    "chinese": "因此，如果要存在公共的中性对象，这些对象在某种意义上可以被许多不同的人所认识，那么必须存在某种超越各人私有且特定的感知数据的东西。",
+    "author": "Bertrand Russell",
+    "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
+    "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-12"
+  },
+  {
+    "original": "There is no logical impossibility in the supposition that the whole of life is a dream, in which we ourselves create all the objects that come before us.",
+    "english": "There is no logical impossibility in the supposition that the whole of life is a dream, in which we ourselves create all the objects that come before us.",
+    "chinese": "假设整个人生都是一场梦境，在梦中我们自己创造了所有呈现在我们面前的对象，这在逻辑上并非不可能。",
+    "author": "Bertrand Russell",
+    "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
+    "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-12"
+  },
+  {
+    "original": "All knowledge, we find, must be built up upon our instinctive beliefs, and if these are rejected, nothing is left.",
+    "english": "All knowledge, we find, must be built up upon our instinctive beliefs, and if these are rejected, nothing is left.",
+    "chinese": "我们发现，所有知识必须建立在我们的本能信念之上，如果这些信念被否定，那么就一无所有。",
+    "author": "Bertrand Russell",
+    "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
+    "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-12"
+  },
+  {
+    "original": "That the only purpose for which power can be rightfully exercised over any member of a civilised community, against his will, is to prevent harm to others.",
+    "english": "That the only purpose for which power can be rightfully exercised over any member of a civilised community, against his will, is to prevent harm to others.",
+    "chinese": "权力被正当地行使于任何文明社会成员身上，违背其意愿，其唯一目的就是防止对他人的伤害。",
+    "author": "John Stuart Mill",
+    "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-12"
+  },
+  {
+    "original": "The only part of the conduct of any one, for which he is amenable to society, is that which concerns others.",
+    "english": "The only part of the conduct of any one, for which he is amenable to society, is that which concerns others.",
+    "chinese": "任何人行为中，他对社会负有责任的唯一部分是涉及他人的行为。",
+    "author": "John Stuart Mill",
+    "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-12"
   }
 ]
