@@ -259,5 +259,41 @@
     "status": "needs_review",
     "reason": "Exact quotation not found in retrieved text",
     "discovered_at": "2026-12-12"
+  },
+  {
+    "original": "The peculiar evil of silencing the expression of an opinion is, that it is robbing the human race; posterity as well as the existing generation; those who dissent from the opinion, still more than those who hold it.",
+    "author": "John Stuart Mill",
+    "source": "On Liberty",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "status": "needs_review",
+    "reason": "Exact quotation not found in retrieved text",
+    "discovered_at": "2026-12-13"
+  },
+  {
+    "original": "Complete liberty of contradicting and disproving our opinion, is the very condition which justifies us in assuming its truth for purposes of action.",
+    "author": "John Stuart Mill",
+    "source": "On Liberty",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "status": "needs_review",
+    "reason": "Exact quotation not found in retrieved text",
+    "discovered_at": "2026-12-13"
+  },
+  {
+    "original": "Reward, is either of Gift, or by Contract. When by Contract, it is called Salary, and Wages; which is benefit due for service performed, or promised.",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "status": "needs_review",
+    "reason": "Exact quotation not found in retrieved text",
+    "discovered_at": "2026-12-13"
+  },
+  {
+    "original": "The benefits which a Soveraign bestoweth on a Subject, for fear of some power, and ability he hath to do hurt to the Common-wealth, are not properly Rewards.",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "status": "needs_review",
+    "reason": "Exact quotation not found in retrieved text",
+    "discovered_at": "2026-12-13"
   }
 ]

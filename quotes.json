@@ -991,5 +991,70 @@
     "verified": true,
     "verification_method": "exact_match_to_retrieved_public_domain_text",
     "verified_at": "2026-12-12"
+  },
+  {
+    "original": "If all mankind minus one, were of one opinion, and only one person were of the contrary opinion, mankind would be no more justified in silencing that one person, than he, if he had the power, would be justified in silencing mankind.",
+    "english": "If all mankind minus one, were of one opinion, and only one person were of the contrary opinion, mankind would be no more justified in silencing that one person, than he, if he had the power, would be justified in silencing mankind.",
+    "chinese": "如果全人类除了一个人都持有同一观点，而只有一个人持相反观点，那么人类无权压制那个人，就像那个人若有权力也无权压制全人类一样。",
+    "author": "John Stuart Mill",
+    "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-13"
+  },
+  {
+    "original": "We can never be sure that the opinion we are endeavouring to stifle is a false opinion; and if we were sure, stifling it would be an evil still.",
+    "english": "We can never be sure that the opinion we are endeavouring to stifle is a false opinion; and if we were sure, stifling it would be an evil still.",
+    "chinese": "我们永远无法确定我们试图压制的观点是错误的；即使确定，压制它仍然是一种恶行。",
+    "author": "John Stuart Mill",
+    "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-13"
+  },
+  {
+    "original": "All Punishments of Innocent subjects, be they great or little, are against the Law of Nature; For Punishment is only of Transgression of the Law, and therefore there can be no Punishment of the Innocent.",
+    "english": "All Punishments of Innocent subjects, be they great or little, are against the Law of Nature; For Punishment is only of Transgression of the Law, and therefore there can be no Punishment of the Innocent.",
+    "chinese": "对无辜者的所有惩罚，无论大小，都是违反自然法的；因为惩罚仅针对法律的违反，因此无辜者不应受到惩罚。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-13"
+  },
+  {
+    "original": "For all men that are not Subjects, are either Enemies, or else they have ceased from being so, by some precedent covenants.",
+    "english": "For all men that are not Subjects, are either Enemies, or else they have ceased from being so, by some precedent covenants.",
+    "chinese": "所有非臣民的人，要么是敌人，要么因先前的契约而不再是臣民。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-13"
+  },
+  {
+    "original": "Dissolution Of Common-wealths Proceedeth From Imperfect Institution Though nothing can be immortall, which mortals make; yet, if men had the use of reason they pretend to, their Common-wealths might be secured, at least, from perishing by internall diseases.",
+    "english": "Dissolution Of Common-wealths Proceedeth From Imperfect Institution Though nothing can be immortall, which mortals make; yet, if men had the use of reason they pretend to, their Common-wealths might be secured, at least, from perishing by internall diseases.",
+    "chinese": "国家的解体源于制度的不完善。虽然凡人所造之物无不朽，但若人们真正运用理性，国家至少可以避免因内乱而灭亡。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-13"
   }
 ]
