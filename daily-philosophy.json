@@ -1,15 +1,15 @@
 {
-  "original": "That the only purpose for which power can be rightfully exercised over any member of a civilised community, against his will, is to prevent harm to others.",
-  "english": "That the only purpose for which power can be rightfully exercised over any member of a civilised community, against his will, is to prevent harm to others.",
-  "chinese": "权力被正当地行使于任何文明社会成员身上，违背其意愿，其唯一目的就是防止对他人的伤害。",
+  "original": "The claim of the individual to be heard, to say what he likes, to do what he likes, to live as he likes, is absolutely necessary, not only for the variety of elements without which life is poor, but also for the hope of a future age.",
+  "english": "The claim of the individual to be heard, to say what he likes, to do what he likes, to live as he likes, is absolutely necessary, not only for the variety of elements without which life is poor, but also for the hope of a future age.",
+  "chinese": "个人要求被听见，说自己喜欢的话，做自己喜欢的事，过自己喜欢的生活，是绝对必要的，不仅为了生活中缺少这些元素会变得贫乏，也为了未来时代的希望。",
   "author": "John Stuart Mill",
   "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
   "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "这段话摘自约翰·斯图亚特·密尔的《论自由》，表达了其著名的“伤害原则”（harm principle）。密尔主张，个人自由是现代自由主义的根基，政府或社会只有在防止个人行为对他人造成伤害时，才有正当理由干预。这一观点强调个体自主权的重要性及社会干预的限制，反对为了所谓道德或社会利益无限制地侵害个人自由。该原则在近代政治哲学中启发了关于权力正当性与自由边界的讨论。然而，伤害的界定本身具有争议，有时可能被过度扩大或狭隘理解，导致对自由的误读。例如，将“伤害”过度泛化为“冒犯”或“不利影响”，可能引发权力的滥用或自由的削减。因此，密尔的伤害原则需结合具体社会语境与法律实践，审慎把握权力干预的合理界限。",
+  "note": "约翰·斯图尔特·密尔在《论自由》中强调个人自由的根本价值，认为个人表达和行为的自由不仅丰富了当下生活的多样性，也为未来社会的进步奠定基础。这一观点植根于启蒙时代对理性与自我实现的重视，密尔反对集体主义压制个体声音。他所强调的“个人要求被听见”旨在保障思想和行为的自由空间，认为这种自由是社会多元活力的源泉。然而，若断章取义为“个人自由无条件的放任”，则可能误解密尔对“自由”的限制性，忽视他提出的“自由不得伤害他人”的原则，导致自由概念失衡。密尔的自由理念是一种责任与权利并重的自由，既维护个体独立，也联结社会整体福祉。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-12-12",
-  "updated_at": "2026-12-13T09:54:54.293653+08:00",
-  "slot": "2026-12-13-morning",
-  "note_generated_at": "2026-12-13T09:54:54.293653+08:00"
+  "verified_at": "2026-12-10",
+  "updated_at": "2026-12-13T16:23:39.243918+08:00",
+  "slot": "2026-12-13-evening",
+  "note_generated_at": "2026-12-13T16:23:39.243918+08:00"
 }
