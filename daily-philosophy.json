@@ -1,15 +1,15 @@
 {
-  "original": "If all mankind minus one, were of one opinion, and only one person were of the contrary opinion, mankind would be no more justified in silencing that one person, than he, if he had the power, would be justified in silencing mankind.",
-  "english": "If all mankind minus one, were of one opinion, and only one person were of the contrary opinion, mankind would be no more justified in silencing that one person, than he, if he had the power, would be justified in silencing mankind.",
-  "chinese": "如果全人类除了一个人都持有同一观点，而只有一个人持相反观点，那么人类无权压制那个人，就像那个人若有权力也无权压制全人类一样。",
-  "author": "John Stuart Mill",
-  "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
-  "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+  "original": "For of them that are the first movers in the disturbance of Common-wealth, (which can never happen without a Civill Warre,) very few are left alive long enough, to see their new Designes established",
+  "english": "For of them that are the first movers in the disturbance of Common-wealth, (which can never happen without a Civill Warre,) very few are left alive long enough, to see their new Designes established",
+  "chinese": "对于那些最初搅乱国家的人（这永远不会没有内战发生），很少有人能活得足够久，看到他们的新设计得以实现。",
+  "author": "Thomas Hobbes",
+  "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+  "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "这段话出自约翰·斯图尔特·密尔的《论自由》，强调了言论自由的重要性和个体权利的不可侵犯。在哲学语境中，密尔反对多数暴政，主张保护少数意见的表达空间，认为即使只有一个人持不同意见，也应被尊重，因为真理往往通过多元观点的碰撞而显现。该论断警示了权力滥用可能导致的思想压制，强调真正的正义应是人人平等地享有表达自由。误读常见于将此话片面理解为鼓励无条件的言论自由，而忽视了密尔后续对言论自由边界如“伤害原则”的限定，及言论自由需在不伤害他人前提下行使的伦理考量。",
+  "note": "这段话出自霍布斯的《利维坦》，反映了其关于社会秩序与政治动荡的核心思想。霍布斯认为，国家的混乱与内战密切相关，凡是最先挑起动乱者，往往难以生存至其变革得以确立之时，体现出政治斗争的残酷和激烈。这里，“新设计”指的是动乱者试图建立的新政治秩序或体制，但霍布斯强调这种变革过程充满危险与不确定性。此处可见霍布斯对政治稳定的重视，他警示内战必然带来社会的破坏与死亡，进而折射出其“自然状态”的无序与“利维坦”强权保障和平的必要性。一种可能的误读是将这句话解读为对变革的全面否定，实则霍布斯并非直截了当反对政治变革，而是揭示变革过程中的严酷事实及其对社会稳定的威胁。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-12-13",
-  "updated_at": "2026-12-14T16:54:54.283630+08:00",
-  "slot": "2026-12-14-evening",
-  "note_generated_at": "2026-12-14T16:54:54.283630+08:00"
+  "verified_at": "2026-12-10",
+  "updated_at": "2026-12-15T04:34:11.553441+08:00",
+  "slot": "2026-12-15-morning",
+  "note_generated_at": "2026-12-15T04:34:11.553441+08:00"
 }
