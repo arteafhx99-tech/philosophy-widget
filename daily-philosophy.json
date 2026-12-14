@@ -1,15 +1,15 @@
 {
-  "original": "logic, instead of being, as formerly, the bar to possibilities, has become the great liberator of the imagination",
-  "english": "logic, instead of being, as formerly, the bar to possibilities, has become the great liberator of the imagination",
-  "chinese": "逻辑不再像以前那样限制可能性，而是成为想象力的伟大解放者",
-  "author": "Bertrand Russell",
-  "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
-  "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+  "original": "If all mankind minus one, were of one opinion, and only one person were of the contrary opinion, mankind would be no more justified in silencing that one person, than he, if he had the power, would be justified in silencing mankind.",
+  "english": "If all mankind minus one, were of one opinion, and only one person were of the contrary opinion, mankind would be no more justified in silencing that one person, than he, if he had the power, would be justified in silencing mankind.",
+  "chinese": "如果全人类除了一个人都持有同一观点，而只有一个人持相反观点，那么人类无权压制那个人，就像那个人若有权力也无权压制全人类一样。",
+  "author": "John Stuart Mill",
+  "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+  "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "罗素在《哲学问题》中提出，逻辑不再仅是对思维可能性施加限制的工具，而是成为释放想象力的关键力量。这一观点体现了20世纪逻辑与哲学的转变：逻辑不再是僵化的规则体系，而是理解世界、探索思想多样性的基础。通过严密的逻辑推理，哲学家得以构建新的思维路径，开辟前所未有的可能性空间。需要注意的是，此处“解放想象力”并非鼓励随意幻想，而是指逻辑帮助澄清观念和概念，使探索更加精准且富有创造性。因此，若将逻辑简单理解为限制思维的枷锁，反而忽视了其作为创新工具的功能，可能导致对罗素思想的误读。",
+  "note": "这段话出自约翰·斯图尔特·密尔的《论自由》，强调了言论自由的重要性和个体权利的不可侵犯。在哲学语境中，密尔反对多数暴政，主张保护少数意见的表达空间，认为即使只有一个人持不同意见，也应被尊重，因为真理往往通过多元观点的碰撞而显现。该论断警示了权力滥用可能导致的思想压制，强调真正的正义应是人人平等地享有表达自由。误读常见于将此话片面理解为鼓励无条件的言论自由，而忽视了密尔后续对言论自由边界如“伤害原则”的限定，及言论自由需在不伤害他人前提下行使的伦理考量。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-12-09",
-  "updated_at": "2026-12-14T09:39:50.375503+08:00",
-  "slot": "2026-12-14-morning",
-  "note_generated_at": "2026-12-14T09:39:50.375503+08:00"
+  "verified_at": "2026-12-13",
+  "updated_at": "2026-12-14T16:54:54.283630+08:00",
+  "slot": "2026-12-14-evening",
+  "note_generated_at": "2026-12-14T16:54:54.283630+08:00"
 }
