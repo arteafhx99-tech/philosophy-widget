@@ -1056,5 +1056,70 @@
     "verified": true,
     "verification_method": "exact_match_to_retrieved_public_domain_text",
     "verified_at": "2026-12-13"
+  },
+  {
+    "original": "the measure of Good and Evill actions, is the Civill Law; and the Judge the Legislator, who is alwayes Representative of the Common-wealth.",
+    "english": "the measure of Good and Evill actions, is the Civill Law; and the Judge the Legislator, who is alwayes Representative of the Common-wealth.",
+    "chinese": "善恶行为的尺度是民法；而法官即立法者，始终是共同体的代表。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-14"
+  },
+  {
+    "original": "For a mans Conscience, and his Judgement is the same thing; and as the Judgement, so also the Conscience may be erroneous.",
+    "english": "For a mans Conscience, and his Judgement is the same thing; and as the Judgement, so also the Conscience may be erroneous.",
+    "chinese": "因为人的良心与判断是同一件事；正如判断一样，良心也可能是错误的。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-14"
+  },
+  {
+    "original": "Faith comes by hearing, and hearing by those accidents, which guide us into the presence of them that speak to us; which accidents are all contrived by God Almighty; and yet are not supernaturall, but onely, for the great number of them that concurre to every effect, unobservable.",
+    "english": "Faith comes by hearing, and hearing by those accidents, which guide us into the presence of them that speak to us; which accidents are all contrived by God Almighty; and yet are not supernaturall, but onely, for the great number of them that concurre to every effect, unobservable.",
+    "chinese": "信仰来自听闻，而听闻来自那些引导我们到说话者面前的偶然事件；这些偶然事件都是全能的上帝安排的，且并非超自然，只是因众多偶然因素共同作用而不易察觉。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-14"
+  },
+  {
+    "original": "It is true, that Soveraigns are all subjects to the Lawes of Nature; because such lawes be Divine, and cannot by any man, or Common-wealth be abrogated.",
+    "english": "It is true, that Soveraigns are all subjects to the Lawes of Nature; because such lawes be Divine, and cannot by any man, or Common-wealth be abrogated.",
+    "chinese": "确实，君主都受自然法则的约束；因为这些法则是神圣的，任何人或共同体都无法废除。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-14"
+  },
+  {
+    "original": "For what is it to divide the Power of a Common-wealth, but to Dissolve it; for Powers divided mutually destroy each other.",
+    "english": "For what is it to divide the Power of a Common-wealth, but to Dissolve it; for Powers divided mutually destroy each other.",
+    "chinese": "分割共同体的权力不就是解散它吗？因为分割的权力会相互毁灭。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-14"
   }
 ]
