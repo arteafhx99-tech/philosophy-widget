@@ -1121,5 +1121,70 @@
     "verified": true,
     "verification_method": "exact_match_to_retrieved_public_domain_text",
     "verified_at": "2026-12-14"
+  },
+  {
+    "original": "Acquaintance with objects essentially consists in a relation between the mind and something other than the mind; it is this that constitutes the mind's power of knowing things.",
+    "english": "Acquaintance with objects essentially consists in a relation between the mind and something other than the mind; it is this that constitutes the mind's power of knowing things.",
+    "chinese": "与对象的相识本质上是心灵与心灵之外某物之间的关系；正是这种关系构成了心灵认识事物的能力。",
+    "author": "Bertrand Russell",
+    "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
+    "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-15"
+  },
+  {
+    "original": "We can never truly judge that something with which we are not acquainted exists.",
+    "english": "We can never truly judge that something with which we are not acquainted exists.",
+    "chinese": "我们永远无法真正判断我们不相识的某物存在。",
+    "author": "Bertrand Russell",
+    "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
+    "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-15"
+  },
+  {
+    "original": "All our knowledge, both knowledge of things and knowledge of truths, rests upon acquaintance as its foundation.",
+    "english": "All our knowledge, both knowledge of things and knowledge of truths, rests upon acquaintance as its foundation.",
+    "chinese": "我们所有的知识，无论是事物知识还是真理知识，都以相识为其基础。",
+    "author": "Bertrand Russell",
+    "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
+    "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-15"
+  },
+  {
+    "original": "The high-priest who rent his garments when the words were pronounced, which, according to all the ideas of his country, constituted the blackest guilt, was in all probability quite as sincere in his horror and indignation, as the generality of respectable and pious men now are in the religious and moral sentiments they profess;",
+    "english": "The high-priest who rent his garments when the words were pronounced, which, according to all the ideas of his country, constituted the blackest guilt, was in all probability quite as sincere in his horror and indignation, as the generality of respectable and pious men now are in the religious and moral sentiments they profess;",
+    "chinese": "当那些话语被宣告时，按照他国家的所有观念，这构成了最严重的罪恶，那位大祭司撕裂了他的衣服，他很可能对自己的恐惧和愤怒是完全真诚的，就像现在大多数受人尊敬和虔诚的人在他们所宣称的宗教和道德情感中一样真诚。",
+    "author": "John Stuart Mill",
+    "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-15"
+  },
+  {
+    "original": "If ever any one, possessed of power, had grounds for thinking himself the best and most enlightened among his cotemporaries, it was the Emperor Marcus Aurelius.",
+    "english": "If ever any one, possessed of power, had grounds for thinking himself the best and most enlightened among his cotemporaries, it was the Emperor Marcus Aurelius.",
+    "chinese": "如果有谁拥有权力，有理由认为自己是同时代人中最优秀和最开明的，那就是皇帝马库斯·奥勒留斯。",
+    "author": "John Stuart Mill",
+    "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-15"
   }
 ]
