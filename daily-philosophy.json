@@ -1,15 +1,15 @@
 {
-  "original": "It is possible that logically the individual is prior to the State; historically and in the order of Nature, the State is prior to the individual.",
-  "english": "It is possible that logically the individual is prior to the State; historically and in the order of Nature, the State is prior to the individual.",
-  "chinese": "逻辑上个人可能先于国家；但从历史和自然秩序来看，国家先于个人。",
-  "author": "John Stuart Mill",
-  "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
-  "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+  "original": "For when a man has weighed things as long as the time permits, and resolves not, the difference of weight is but little; and therefore if he resolve not, he overvalues little things, which is Pusillanimity.",
+  "english": "For when a man has weighed things as long as the time permits, and resolves not, the difference of weight is but little; and therefore if he resolve not, he overvalues little things, which is Pusillanimity.",
+  "chinese": "当一个人尽可能长时间权衡事物却仍无法决定时，差别其实很小；因此若他不决定，就是过分重视小事，这就是怯懦。",
+  "author": "Thomas Hobbes",
+  "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+  "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "此处米尔的话揭示了个人与国家关系的复杂性，区分了逻辑上的先后与历史及自然秩序上的先后。在逻辑层面，个人作为理性的、自由的主体，构成社会与国家的基础，故可视为先于国家；但从现实历史发展及自然社会形成的角度看，国家或社会组织先于个体的独立存在，国家形态为个体提供了生存和发展的条件。米尔的这一论述旨在批判那种简单将国家绝对优先于个人的观念，同时也避免了个人主义的极端，强调两者的辩证关系。误读此句可能忽略了米尔“逻辑”与“历史”“自然”维度的区分，误以为他支持国家对个人的绝对优先，从而削弱个体自由在政治哲学中的中心地位。实际上，米尔旨在强调个体自由应在国家存在的前提下被保护和尊重。",
+  "note": "霍布斯在这段论述中强调了决断的重要性，提出了“拖延不决实则因过度关注细微差别而显出怯懦”的观点。从其政治哲学视角看，霍布斯主张理性计算和果断行动以维持社会秩序和个人安全。权衡利弊应在合理时间内完成，过度犹豫往往源于对微小差异的过度放大，反映出一种精神上的软弱，即怯懦（pusillanimity）。这一判断警示个体避免陷入无谓的纠结，从而影响行动力。然而，若忽视复杂情境中合理延迟决策的可能性，或将一切犹豫不决简化为怯懦，则可能误读霍布斯的精神，忽略其深层对于理性和权力平衡的考量。总之，此语境下的“怯懦”不仅是情感评价，更关乎理性决策的实际效能。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-12-09",
-  "updated_at": "2026-12-16T23:11:26.883351+08:00",
-  "slot": "2026-12-16-evening",
-  "note_generated_at": "2026-12-16T23:11:26.883351+08:00"
+  "verified_at": "2026-11-10",
+  "updated_at": "2026-12-17T03:50:12.060833+08:00",
+  "slot": "2026-12-17-morning",
+  "note_generated_at": "2026-12-17T03:50:12.060833+08:00"
 }
