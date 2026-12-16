@@ -1,15 +1,15 @@
 {
-  "original": "Faith comes by hearing, and hearing by those accidents, which guide us into the presence of them that speak to us; which accidents are all contrived by God Almighty; and yet are not supernaturall, but onely, for the great number of them that concurre to every effect, unobservable.",
-  "english": "Faith comes by hearing, and hearing by those accidents, which guide us into the presence of them that speak to us; which accidents are all contrived by God Almighty; and yet are not supernaturall, but onely, for the great number of them that concurre to every effect, unobservable.",
-  "chinese": "信仰来自听闻，而听闻来自那些引导我们到说话者面前的偶然事件；这些偶然事件都是全能的上帝安排的，且并非超自然，只是因众多偶然因素共同作用而不易察觉。",
-  "author": "Thomas Hobbes",
-  "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
-  "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+  "original": "All our knowledge, both knowledge of things and knowledge of truths, rests upon acquaintance as its foundation.",
+  "english": "All our knowledge, both knowledge of things and knowledge of truths, rests upon acquaintance as its foundation.",
+  "chinese": "我们所有的知识，无论是事物知识还是真理知识，都以相识为其基础。",
+  "author": "Bertrand Russell",
+  "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
+  "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "霍布斯在此论述信仰的产生机制，将其归结为“听闻”（hearing）的经验过程，强调信仰并非凭空显现，而是借助一系列偶然事件将我们引向信息的源头。这些“偶然事件”被视作全能上帝的布置，体现了神意的普遍安排，却又非传统意义上的超自然干预，而是因多种因素复杂交织而显得不可察觉。此观点置于霍布斯的哲学语境中，符合其自然主义的倾向，即倾向于解释宗教经验为自然原因的结果，反对神秘主义的超自然诠释。若将其读作否认神的介入或全盘否认信仰的正当性，可能误解了霍布斯通过理性和经验解释信仰生成的意图，忽视了神在世界秩序中隐秘而全能的角色。",
+  "note": "罗素在《哲学问题》中提出“相识”（acquaintance）作为知识的基础，意在强调直接经验在认知中的核心地位。他区分了“相识”与“描述知识”，认为相识是一种无中介的、直接接触对象的认知方式，而描述知识则是通过语言或其他符号媒介获得的间接知识。这一观点旨在解决知识的基础问题，避免完全依赖抽象推理或间接证据而导致的怀疑论困境。值得注意的是，将知识基础简化为“相识”容易被误解为经验主义的极端形式，忽视了理性和逻辑在知识建构中的作用。此外，罗素的相识论强调感官经验与直观对象的直接联系，但并非意味着接受所有经验为真，而是需要理性加以整理与验证。这一思想语境反映了20世纪分析哲学对知识基础的探讨及其反怀疑主义倾向。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-12-14",
-  "updated_at": "2026-12-15T22:55:19.259004+08:00",
-  "slot": "2026-12-15-evening",
-  "note_generated_at": "2026-12-15T22:55:19.259004+08:00"
+  "verified_at": "2026-12-15",
+  "updated_at": "2026-12-16T08:07:21.720619+08:00",
+  "slot": "2026-12-16-morning",
+  "note_generated_at": "2026-12-16T08:07:21.720619+08:00"
 }
