@@ -1,15 +1,15 @@
 {
-  "original": "All our knowledge, both knowledge of things and knowledge of truths, rests upon acquaintance as its foundation.",
-  "english": "All our knowledge, both knowledge of things and knowledge of truths, rests upon acquaintance as its foundation.",
-  "chinese": "我们所有的知识，无论是事物知识还是真理知识，都以相识为其基础。",
-  "author": "Bertrand Russell",
-  "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
-  "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+  "original": "It is possible that logically the individual is prior to the State; historically and in the order of Nature, the State is prior to the individual.",
+  "english": "It is possible that logically the individual is prior to the State; historically and in the order of Nature, the State is prior to the individual.",
+  "chinese": "逻辑上个人可能先于国家；但从历史和自然秩序来看，国家先于个人。",
+  "author": "John Stuart Mill",
+  "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+  "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "罗素在《哲学问题》中提出“相识”（acquaintance）作为知识的基础，意在强调直接经验在认知中的核心地位。他区分了“相识”与“描述知识”，认为相识是一种无中介的、直接接触对象的认知方式，而描述知识则是通过语言或其他符号媒介获得的间接知识。这一观点旨在解决知识的基础问题，避免完全依赖抽象推理或间接证据而导致的怀疑论困境。值得注意的是，将知识基础简化为“相识”容易被误解为经验主义的极端形式，忽视了理性和逻辑在知识建构中的作用。此外，罗素的相识论强调感官经验与直观对象的直接联系，但并非意味着接受所有经验为真，而是需要理性加以整理与验证。这一思想语境反映了20世纪分析哲学对知识基础的探讨及其反怀疑主义倾向。",
+  "note": "约翰·斯图亚特·密尔在此论述中区分了逻辑上的优先性和历史及自然秩序上的先后性。他认为，从逻辑推理角度看，个人作为独立的理性主体，其存在是先于国家这个集体实体的前提；但现实历史与自然演化过程中，国家作为组织形式却往往早于个体完全形成的社会功能。这种观点反映了密尔对于个体自由与国家权力关系的深刻思考，强调个体在价值和权利上的根本地位，同时也承认国家作为历史与自然现实的存在不可忽视。误读可能在于简单将“先于”理解为某种绝对的时间顺序，而忽略了密尔对逻辑分析与经验事实的双重区分，导致忽视个体自由对国家合法性的基础作用。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-12-15",
-  "updated_at": "2026-12-16T08:07:21.720619+08:00",
-  "slot": "2026-12-16-morning",
-  "note_generated_at": "2026-12-16T08:07:21.720619+08:00"
+  "verified_at": "2026-12-09",
+  "updated_at": "2026-12-16T12:41:42.686688+08:00",
+  "slot": "2026-12-16-evening",
+  "note_generated_at": "2026-12-16T12:41:42.686688+08:00"
 }
