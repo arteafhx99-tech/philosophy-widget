@@ -1,15 +1,15 @@
 {
-  "original": "For when a man has weighed things as long as the time permits, and resolves not, the difference of weight is but little; and therefore if he resolve not, he overvalues little things, which is Pusillanimity.",
-  "english": "For when a man has weighed things as long as the time permits, and resolves not, the difference of weight is but little; and therefore if he resolve not, he overvalues little things, which is Pusillanimity.",
-  "chinese": "当一个人尽可能长时间权衡事物却仍无法决定时，差别其实很小；因此若他不决定，就是过分重视小事，这就是怯懦。",
+  "original": "The Legislator in all Common-wealths, is only the Soveraign, be he one Man, as in a Monarchy, or one Assembly of men, as in a Democracy, or Aristocracy.",
+  "english": "The Legislator in all Common-wealths, is only the Soveraign, be he one Man, as in a Monarchy, or one Assembly of men, as in a Democracy, or Aristocracy.",
+  "chinese": "所有国家的立法者只有主权者，无论他是一人（如君主制），还是一群人（如民主或贵族制）。",
   "author": "Thomas Hobbes",
   "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
   "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "霍布斯在《利维坦》中指出，当一个人在合理时间内权衡利弊仍无法下决断，说明各种选项之间的差异无甚大异，若依然不决，则是因过分关注细枝末节，从而表现出怯懦（pusillanimity）。这一论断置于霍布斯整体政治哲学和人性论的语境中，即理性的决策旨在保障利益最大化和生存安全，拖延或逃避决断常源于心志薄弱或恐惧。误读可能在于将“怯懦”理解为简单的优柔寡断，而忽视霍布斯强调的是理性计算后的心理状态，意味着对细微差异的过度放大，导致行动能力的缺失。因此，理解此处“怯懦”需结合其功利理性框架和对意志力的重视，体现出一种理性决策的伦理要求。",
+  "note": "霍布斯在《利维坦》中指出，所有国家的立法权归属于“主权者”，无论该主权者是单一君主、民主议会还是贵族集团。这一论断体现了霍布斯对主权绝对性和统一性的强调，他认为唯有集中立法权，国家才能避免内乱与混乱，实现社会秩序的维护。这个观点置于17世纪英国内战的历史语境中，反映出对政治分裂和权力分散带来的危险的深刻警觉。然而，现代政治理论中“主权”与“立法权”的分离、权力制衡思想较为普遍，若机械套用霍布斯的观点，可能误读为对多元治理形式的否定，同时忽视了当代民主制度中权力相互监督与分散的价值。理解霍布斯的立法主权论，应结合其对社会契约和国家为了和平所必需的权威集中理念的整体架构。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-11-10",
-  "updated_at": "2026-12-17T09:18:08.848357+08:00",
-  "slot": "2026-12-17-morning",
-  "note_generated_at": "2026-12-17T09:18:08.848357+08:00"
+  "verified_at": "2026-12-05",
+  "updated_at": "2026-12-17T18:50:41.075728+08:00",
+  "slot": "2026-12-17-evening",
+  "note_generated_at": "2026-12-17T18:50:41.075728+08:00"
 }
