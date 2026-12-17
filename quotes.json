@@ -1251,5 +1251,70 @@
     "verified": true,
     "verification_method": "exact_match_to_retrieved_public_domain_text",
     "verified_at": "2026-12-16"
+  },
+  {
+    "original": "The safety of the People, requireth further, from him, or them that have the Soveraign Power, that Justice be equally administred to all degrees of People;",
+    "english": "The safety of the People, requireth further, from him, or them that have the Soveraign Power, that Justice be equally administred to all degrees of People;",
+    "chinese": "人民的安全进一步要求拥有主权权力的人对所有阶层的人平等地实施正义；",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-17"
+  },
+  {
+    "original": "For in such a contradiction of Opinions, it is most certain, that they have not been sufficiently instructed; and ’tis no wonder, if they yet retain a relish of that subtile liquor, wherewith they were first seasoned, against the Civill Authority.",
+    "english": "For in such a contradiction of Opinions, it is most certain, that they have not been sufficiently instructed; and ’tis no wonder, if they yet retain a relish of that subtile liquor, wherewith they were first seasoned, against the Civill Authority.",
+    "chinese": "在如此矛盾的观点中，毫无疑问，他们没有得到充分的教育；如果他们仍然保留最初对民权的微妙抵触，也不足为奇。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-17"
+  },
+  {
+    "original": "All breaches of the Law, are offences against the Common-wealth: but there be some, that are also against private Persons.",
+    "english": "All breaches of the Law, are offences against the Common-wealth: but there be some, that are also against private Persons.",
+    "chinese": "所有违反法律的行为都是对国家的犯罪，但其中有些也是针对私人。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-17"
+  },
+  {
+    "original": "A good Law is that, which is Needfull, for the Good Of The People, and withall Perspicuous.",
+    "english": "A good Law is that, which is Needfull, for the Good Of The People, and withall Perspicuous.",
+    "chinese": "良法是为人民利益所必需且清晰明了的法律。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-17"
+  },
+  {
+    "original": "The Law is made by the Soveraign Power, and all that is done by such Power, is warranted, and owned by every one of the people; and that which every man will have so, no man can say is unjust.",
+    "english": "The Law is made by the Soveraign Power, and all that is done by such Power, is warranted, and owned by every one of the people; and that which every man will have so, no man can say is unjust.",
+    "chinese": "法律由主权权力制定，所有由此权力所做的事都被人民认可和保证；既然人人如此认同，就无人能说其不公。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-17"
   }
 ]
