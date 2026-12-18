@@ -1,15 +1,15 @@
 {
-  "original": "A Restlesse Desire Of Power, In All Men So that in the first place, I put for a generall inclination of all mankind, a perpetuall and restlesse desire of Power after power, that ceaseth onely in Death.",
-  "english": "A Restlesse Desire Of Power, In All Men So that in the first place, I put for a generall inclination of all mankind, a perpetuall and restlesse desire of Power after power, that ceaseth onely in Death.",
-  "chinese": "所有人都有一种永不停息的权力欲望，这种欲望只有在死亡时才停止。",
-  "author": "Thomas Hobbes",
-  "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
-  "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+  "original": "However unwillingly a person who has a strong opinion may admit the possibility that his opinion may be false, he ought to be moved by the consideration that however true it may be, if it is not fully, frequently, and fearlessly discussed, it will be held as a dead dogma, not a living truth.",
+  "english": "However unwillingly a person who has a strong opinion may admit the possibility that his opinion may be false, he ought to be moved by the consideration that however true it may be, if it is not fully, frequently, and fearlessly discussed, it will be held as a dead dogma, not a living truth.",
+  "chinese": "无论一个持强烈观点的人多么不情愿承认其观点可能是错误的，他都应被这样一个考虑所感动：无论其观点多么真实，如果不被充分、频繁且无畏地讨论，它将被视为死的教条，而非活的真理。",
+  "author": "John Stuart Mill",
+  "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+  "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "霍布斯在《利维坦》中提出“所有人都有一种永不停息的权力欲望，这种欲望只有在死亡时才停止”，这一论断揭示了人类行为背后的根本动力—权力的追求。此观点植根于霍布斯对人性悲观的理解，认为人类天生不安于现状，始终渴望通过权力来保障自身安全与利益扩展。这种“永不停息”的欲望不仅指向具体权力，更是一种趋向不断增强自身影响力和控制力的倾向。理解此语境时不可将其简单等同于野心或暴政的鼓吹；霍布斯并非鼓励无序的权力争夺，而是在描述一种因人类弱点和竞争性导致的普遍现象，进而为其契约论和国家主权的哲学论述奠定基础。误读时，往往忽视霍布斯对权力欲望背后稳定社会秩序重要性的强调，从而曲解其政治哲学意图。",
+  "note": "米尔在此论述了言论自由与思想开放的重要性，强调即便一个人坚信其观点正确，也必须勇于承认可能存在错误的可能性。其核心在于，真理只有在公开、频繁且无畏的讨论中才能展现活力，避免沦为教条化、死板的信条。此观点深植于启蒙理性主义传统，体现了对自由辩论的信仰，主张通过对立观点的碰撞促进真理的澄明。对该段的误读可能在于将“强烈观点”的不可动摇性解读为狭隘的偏执，忽视了米尔意在强调自我批判和开放交流的规范性价值；或者误以为他否定绝对真理，而实际上他强调的是真理的生动呈现需要依赖自由讨论的环境。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-11-10",
-  "updated_at": "2026-12-18T18:24:16.646326+08:00",
-  "slot": "2026-12-18-evening",
-  "note_generated_at": "2026-12-18T18:24:16.646326+08:00"
+  "verified_at": "2026-12-16",
+  "updated_at": "2026-12-19T00:07:33.791817+08:00",
+  "slot": "2026-12-19-morning",
+  "note_generated_at": "2026-12-19T00:07:33.791817+08:00"
 }
