@@ -1,15 +1,15 @@
 {
-  "original": "However unwillingly a person who has a strong opinion may admit the possibility that his opinion may be false, he ought to be moved by the consideration that however true it may be, if it is not fully, frequently, and fearlessly discussed, it will be held as a dead dogma, not a living truth.",
-  "english": "However unwillingly a person who has a strong opinion may admit the possibility that his opinion may be false, he ought to be moved by the consideration that however true it may be, if it is not fully, frequently, and fearlessly discussed, it will be held as a dead dogma, not a living truth.",
-  "chinese": "无论一个持强烈观点的人多么不情愿承认其观点可能是错误的，他都应被这样一个考虑所感动：无论其观点多么真实，如果不被充分、频繁且无畏地讨论，它将被视为死的教条，而非活的真理。",
-  "author": "John Stuart Mill",
-  "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
-  "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+  "original": "Of all Passions, that which enclineth men least to break the Lawes, is Fear.",
+  "english": "Of all Passions, that which enclineth men least to break the Lawes, is Fear.",
+  "chinese": "在所有激情中，最不倾向于使人违法的是恐惧。",
+  "author": "Thomas Hobbes",
+  "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+  "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "密尔在《论自由》中强调言论自由的核心价值，主张即使是最坚定的信念也应允许不断的质疑和公开辩论。这段话体现了他的理性主义与怀疑精神，认为真理唯有在广泛交流、勇敢探讨的环境中，才能从教条状态转化为富有生命力的真理。其思想语境是19世纪启蒙理性与自由思想对权威和专断的反抗，强调个体思想自由对社会进步的重要性。误读可能出现在将该观点简化为“只要讨论就是真理”的工具理性，看不到密尔对“恐惧消除”和“频繁讨论”中理性对话的理想要求，从而忽视了其对自由讨论条件和社会伦理的深刻考量。",
+  "note": "霍布斯在《利维坦》中指出，恐惧作为一种情感，是人们最不可能驱使其违反法律的力量。这一观点根植于其对人性和社会契约的理解：人们因害怕处罚或混乱而遵守法律，从而维系公共秩序。恐惧在此被视为对利己行为的限制，使人们在面对利益与风险的权衡时选择守法。需要注意的是，该论断并非表扬恐惧的积极性，而是以功利和现实主义的视角揭示法律遵守的动力机制。若将此理解为恐惧是道德之源，或抹杀了自由意志与内心信念的作用，则易陷入对人性过于机械化的误读，应结合霍布斯对社会契约中“自然状态”及权威的整体论述来把握其思想脉络。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-12-16",
-  "updated_at": "2026-12-19T07:22:27.007175+08:00",
-  "slot": "2026-12-19-morning",
-  "note_generated_at": "2026-12-19T07:22:27.007175+08:00"
+  "verified_at": "2026-12-10",
+  "updated_at": "2026-12-19T17:55:03.220979+08:00",
+  "slot": "2026-12-19-evening",
+  "note_generated_at": "2026-12-19T17:55:03.220979+08:00"
 }
