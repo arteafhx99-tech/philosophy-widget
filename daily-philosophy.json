@@ -1,15 +1,15 @@
 {
-  "original": "Of all Passions, that which enclineth men least to break the Lawes, is Fear.",
-  "english": "Of all Passions, that which enclineth men least to break the Lawes, is Fear.",
-  "chinese": "在所有激情中，最不倾向于使人违法的是恐惧。",
+  "original": "Another Division Of Law Again, of Positive Lawes some are Humane, some Divine; And of Humane positive lawes, some are Distributive, some Penal.",
+  "english": "Another Division Of Law Again, of Positive Lawes some are Humane, some Divine; And of Humane positive lawes, some are Distributive, some Penal.",
+  "chinese": "法律的另一种划分是，实定法中有些是人法，有些是神法；在人法中，有些是分配法，有些是刑罚法。",
   "author": "Thomas Hobbes",
   "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
   "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "霍布斯在《利维坦》中指出，恐惧作为一种激情，是最不容易促使人们违背法律的情感。这一论断反映出他关于社会契约与法治的核心思想：法律的威严主要依赖于对惩罚的恐惧，从而维持社会秩序。恐惧使人们避免冒险触犯法律，因而是维护公共安全的重要心理机制。然而，若将这句话理解为恐惧是唯一或最优的道德约束，便可能误读霍布斯的立场。霍布斯并非主张法律仅靠恐惧维系，而是强调在无政府状态下，恐惧对法的服从具有基础性的驱动力，体现出其对人性自利与理性利害权衡的洞察。此语境下的“恐惧”更多是理性估计结果的忧虑，而非单纯的情绪反应。",
+  "note": "霍布斯在《利维坦》中提出对实定法的分类，反映了他对法律本质及其来源的深刻思考。实定法既包括“人法”，也包括“神法”，这表明法律既可能源于人类理性和社会契约，也可能根植于宗教和神意的规范体系。在“人法”内部，他进一步区分为“分配法”和“刑罚法”，显示了法律功能的多样性：分配法关乎资源和权利的分配，刑罚法则涉及违背义务时所施加的惩罚。此分类揭示了法律体系中理性与权威、规范与制裁的双重维度，强调了法律的社会调控作用。误解上，若将“神法”简单视为绝对超验法则而忽略其实定法的具体表现，会忽视霍布斯为建立主权权威而综合宗教与政治权力的努力。理解这一划分，有助于更准确地把握霍布斯法学思想中的政治权力基础与法的多重来源。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-12-10",
-  "updated_at": "2026-12-19T23:25:02.927563+08:00",
-  "slot": "2026-12-19-evening",
-  "note_generated_at": "2026-12-19T23:25:02.927563+08:00"
+  "verified_at": "2026-12-08",
+  "updated_at": "2026-12-20T06:48:07.680266+08:00",
+  "slot": "2026-12-20-morning",
+  "note_generated_at": "2026-12-20T06:48:07.680266+08:00"
 }
