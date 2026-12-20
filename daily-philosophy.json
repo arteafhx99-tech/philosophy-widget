@@ -1,15 +1,15 @@
 {
-  "original": "Another Division Of Law Again, of Positive Lawes some are Humane, some Divine; And of Humane positive lawes, some are Distributive, some Penal.",
-  "english": "Another Division Of Law Again, of Positive Lawes some are Humane, some Divine; And of Humane positive lawes, some are Distributive, some Penal.",
-  "chinese": "法律的另一种划分是，实定法中有些是人法，有些是神法；在人法中，有些是分配法，有些是刑罚法。",
-  "author": "Thomas Hobbes",
-  "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
-  "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+  "original": "Acquaintance with objects essentially consists in a relation between the mind and something other than the mind; it is this that constitutes the mind's power of knowing things.",
+  "english": "Acquaintance with objects essentially consists in a relation between the mind and something other than the mind; it is this that constitutes the mind's power of knowing things.",
+  "chinese": "与对象的相识本质上是心灵与心灵之外某物之间的关系；正是这种关系构成了心灵认识事物的能力。",
+  "author": "Bertrand Russell",
+  "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
+  "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "霍布斯在《利维坦》中提出对实定法的分类，反映了他对法律本质及其来源的深刻思考。实定法既包括“人法”，也包括“神法”，这表明法律既可能源于人类理性和社会契约，也可能根植于宗教和神意的规范体系。在“人法”内部，他进一步区分为“分配法”和“刑罚法”，显示了法律功能的多样性：分配法关乎资源和权利的分配，刑罚法则涉及违背义务时所施加的惩罚。此分类揭示了法律体系中理性与权威、规范与制裁的双重维度，强调了法律的社会调控作用。误解上，若将“神法”简单视为绝对超验法则而忽略其实定法的具体表现，会忽视霍布斯为建立主权权威而综合宗教与政治权力的努力。理解这一划分，有助于更准确地把握霍布斯法学思想中的政治权力基础与法的多重来源。",
+  "note": "这段话出自罗素《哲学问题》，强调认识对象作为心灵与外部事物之间的关系。罗素这里回应了传统唯心主义或主体内观主义倾向，主张认识不只是内在精神活动，而是借由心灵与独立于心灵之外的实体建立直接关联。此处“acquaintance”（相识）一词体现他的认识论区分：与“描述性知识”不同，相识是直接、非中介的知道某物，奠定了心灵能认识外部世界的基础。这种观点在20世纪分析哲学中具有重要意义，避免了认知的主客二分过于割裂的困境。然而，若简单理解为心灵与对象的关系即为认识，可能忽视了认知过程中的语言、概念及解释作用，导致对认识复杂性的简化误读。因而，应将此观点置于罗素区分“相识”与“描述”的语境中，理解其揭示认识基础的哲学意图。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-12-08",
-  "updated_at": "2026-12-20T06:48:07.680266+08:00",
-  "slot": "2026-12-20-morning",
-  "note_generated_at": "2026-12-20T06:48:07.680266+08:00"
+  "verified_at": "2026-12-15",
+  "updated_at": "2026-12-20T17:58:23.339021+08:00",
+  "slot": "2026-12-20-evening",
+  "note_generated_at": "2026-12-20T17:58:23.339021+08:00"
 }
