@@ -413,5 +413,10 @@
     "slot": "2026-12-20-evening",
     "original": "Acquaintance with objects essentially consists in a relation between the mind and something other than the mind; it is this that constitutes the mind's power of knowing things.",
     "author": "Bertrand Russell"
+  },
+  {
+    "slot": "2026-12-21-morning",
+    "original": "The logical principle is as follows: 'Suppose it known that _if_ this is true, then that is true. Suppose it also known that this _is_ true, then it follows that that is true.'",
+    "author": "Bertrand Russell"
   }
 ]

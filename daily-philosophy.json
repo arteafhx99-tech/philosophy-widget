@@ -1,15 +1,15 @@
 {
-  "original": "Acquaintance with objects essentially consists in a relation between the mind and something other than the mind; it is this that constitutes the mind's power of knowing things.",
-  "english": "Acquaintance with objects essentially consists in a relation between the mind and something other than the mind; it is this that constitutes the mind's power of knowing things.",
-  "chinese": "与对象的相识本质上是心灵与心灵之外某物之间的关系；正是这种关系构成了心灵认识事物的能力。",
+  "original": "The logical principle is as follows: 'Suppose it known that _if_ this is true, then that is true. Suppose it also known that this _is_ true, then it follows that that is true.'",
+  "english": "The logical principle is as follows: 'Suppose it known that _if_ this is true, then that is true. Suppose it also known that this _is_ true, then it follows that that is true.'",
+  "chinese": "逻辑原则如下：‘假设已知如果此为真，则彼为真。假设也已知此为真，则彼必为真。’",
   "author": "Bertrand Russell",
   "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
   "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "罗素在此指出“与对象的相识”本质上是一种心灵与外在事物之间的关系，强调认识的基础在于主体与客体的连接。这句话体现了经验主义的核心观点：知识不是凭空产生，而是心灵与现实之间的直接接触和关系的结果。这里“认识能力”并非孤立的内在状态，而是通过心灵对外部事物的把握而得到实现。这一立场反对将知识简化为仅仅是观念或内省，提醒我们关注认知的指向性和对象性。误读可能在于忽视“关系”的动态性，仅将认识视为单方面的“心灵活动”，忽略了对象在认识过程中的不可替代性。罗素的表述旨在强调，知识的实质是心灵与现实的相互关系，而非纯粹主观的构造。",
+  "note": "罗素在《哲学问题》中指出的逻辑原则，即经典的“假言推理”（modus ponens），是西方形式逻辑的基石。该原则表明：如果我们已知“如果A，则B”为真，且已知A为真，那么必定可以推断出B也为真。这种推理方式看似直白，却构成理性论证和知识构建的核心方法，体现了分析哲学对逻辑严密性的重视。\n\n理解该原则时，需注意它适用于真值明确的命题条件下，且前提中的“如果……则……”关系必须确实成立，否则推论并不具备必然性。此外，误将该原则应用于模糊或非形式化语境，可能导致逻辑谬误或不当引申。罗素通过明确这一逻辑规则，旨在体现哲学分析的科学性质，避免因语义含糊或推理不严密而产生的误解。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-12-15",
-  "updated_at": "2026-12-20T23:36:43.367129+08:00",
-  "slot": "2026-12-20-evening",
-  "note_generated_at": "2026-12-20T23:36:43.367129+08:00"
+  "verified_at": "2026-11-09",
+  "updated_at": "2026-12-21T07:06:07.136262+08:00",
+  "slot": "2026-12-21-morning",
+  "note_generated_at": "2026-12-21T07:06:07.136262+08:00"
 }
