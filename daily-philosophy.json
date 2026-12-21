@@ -1,15 +1,15 @@
 {
-  "original": "The logical principle is as follows: 'Suppose it known that _if_ this is true, then that is true. Suppose it also known that this _is_ true, then it follows that that is true.'",
-  "english": "The logical principle is as follows: 'Suppose it known that _if_ this is true, then that is true. Suppose it also known that this _is_ true, then it follows that that is true.'",
-  "chinese": "逻辑原则如下：‘假设已知如果此为真，则彼为真。假设也已知此为真，则彼必为真。’",
-  "author": "Bertrand Russell",
-  "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
-  "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+  "original": "A Crime which we know to be so, is greater than the same Crime proceeding from a false perswasion that it is lawfull",
+  "english": "A Crime which we know to be so, is greater than the same Crime proceeding from a false perswasion that it is lawfull",
+  "chinese": "我们明知是犯罪的行为，比因错误相信其合法而犯下的同样犯罪更严重",
+  "author": "Thomas Hobbes",
+  "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+  "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "罗素在《哲学问题》中指出的逻辑原则，即经典的“假言推理”（modus ponens），是西方形式逻辑的基石。该原则表明：如果我们已知“如果A，则B”为真，且已知A为真，那么必定可以推断出B也为真。这种推理方式看似直白，却构成理性论证和知识构建的核心方法，体现了分析哲学对逻辑严密性的重视。\n\n理解该原则时，需注意它适用于真值明确的命题条件下，且前提中的“如果……则……”关系必须确实成立，否则推论并不具备必然性。此外，误将该原则应用于模糊或非形式化语境，可能导致逻辑谬误或不当引申。罗素通过明确这一逻辑规则，旨在体现哲学分析的科学性质，避免因语义含糊或推理不严密而产生的误解。",
+  "note": "霍布斯此句强调了行为者对自身行为法律性质的认知在道德或法律责任评判中的重要性。在其著作《利维坦》中，霍布斯构建了以社会契约和主权权威为基础的政治哲学体系，法律的有效性依赖于主权者的制定和执行。明知某行为违法而仍为之，显示行为者对社会秩序的公然挑战或蔑视，因而责任更重；而因错误信仰其合法而为之，则责任相对较轻，体现了一种认知上的过失区别。可能的误读在于忽视霍布斯对法律权威的绝对性理解，错误将此句解读为对行为动机的道德宽恕，而忽略其根本目的在于维护主权秩序和公共安全，强调认知与服从主权法令的关系。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-11-09",
-  "updated_at": "2026-12-21T07:06:07.136262+08:00",
-  "slot": "2026-12-21-morning",
-  "note_generated_at": "2026-12-21T07:06:07.136262+08:00"
+  "verified_at": "2026-12-11",
+  "updated_at": "2026-12-21T19:37:16.691041+08:00",
+  "slot": "2026-12-21-evening",
+  "note_generated_at": "2026-12-21T19:37:16.691041+08:00"
 }
