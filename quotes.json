@@ -1511,5 +1511,70 @@
     "verified": true,
     "verification_method": "exact_match_to_retrieved_public_domain_text",
     "verified_at": "2026-12-20"
+  },
+  {
+    "original": "The belief in the law of contradiction is a belief about things, not only about thoughts.",
+    "english": "The belief in the law of contradiction is a belief about things, not only about thoughts.",
+    "chinese": "对矛盾律的信仰是关于事物的信仰，而不仅仅是关于思想的信仰。",
+    "author": "Bertrand Russell",
+    "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
+    "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-21"
+  },
+  {
+    "original": "It is, however, obvious that law and authority have no business with restraining either, while opinion ought, in every instance, to determine its verdict by the circumstances of the individual case;",
+    "english": "It is, however, obvious that law and authority have no business with restraining either, while opinion ought, in every instance, to determine its verdict by the circumstances of the individual case;",
+    "chinese": "然而，显然法律和权威无权限制任何一方，而舆论应在每个具体情况下自行裁定。",
+    "author": "John Stuart Mill",
+    "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-21"
+  },
+  {
+    "original": "The liberty of the individual must be thus far limited; he must not make himself a nuisance to other people.",
+    "english": "The liberty of the individual must be thus far limited; he must not make himself a nuisance to other people.",
+    "chinese": "个人的自由必须在此范围内受到限制；他不得成为他人的麻烦。",
+    "author": "John Stuart Mill",
+    "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-21"
+  },
+  {
+    "original": "It is desirable, in short, that in things which do not primarily concern others, individuality should assert itself.",
+    "english": "It is desirable, in short, that in things which do not primarily concern others, individuality should assert itself.",
+    "chinese": "简言之，在不主要涉及他人的事务中，个性应当得到彰显。",
+    "author": "John Stuart Mill",
+    "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-21"
+  },
+  {
+    "original": "when any thing therein written is too hard for our examination, wee are bidden to captivate our understanding to the Words; and not to labour in sifting out a Philosophicall truth by Logick, of such mysteries as are not comprehensible",
+    "english": "when any thing therein written is too hard for our examination, wee are bidden to captivate our understanding to the Words; and not to labour in sifting out a Philosophicall truth by Logick, of such mysteries as are not comprehensible",
+    "chinese": "当其中所写之事难以审查时，我们被告知要将理解力束缚于文字，而非用逻辑去探究那些不可理解的哲学真理。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-21"
   }
 ]
