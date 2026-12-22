@@ -1576,5 +1576,70 @@
     "verified": true,
     "verification_method": "exact_match_to_retrieved_public_domain_text",
     "verified_at": "2026-12-21"
+  },
+  {
+    "original": "No one would assert that people ought not to put into their mode of life, and into the conduct of their concerns, any impress whatever of their own judgment, or of their own individual character.",
+    "english": "No one would assert that people ought not to put into their mode of life, and into the conduct of their concerns, any impress whatever of their own judgment, or of their own individual character.",
+    "chinese": "没有人会断言人们不应该在他们的生活方式和行为中体现出自己的判断或个人特征。",
+    "author": "John Stuart Mill",
+    "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-22"
+  },
+  {
+    "original": "The human faculties of perception, judgment, discriminative feeling, mental activity, and even moral preference, are exercised only in making a choice.",
+    "english": "The human faculties of perception, judgment, discriminative feeling, mental activity, and even moral preference, are exercised only in making a choice.",
+    "chinese": "人的感知、判断、辨别感受、思维活动，甚至道德偏好等能力，只有在做出选择时才得到锻炼。",
+    "author": "John Stuart Mill",
+    "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-22"
+  },
+  {
+    "original": "He who lets the world, or his own portion of it, choose his plan of life for him, has no need of any other faculty than the ape-like one of imitation.",
+    "english": "He who lets the world, or his own portion of it, choose his plan of life for him, has no need of any other faculty than the ape-like one of imitation.",
+    "chinese": "让世界或其一部分为自己选择生活计划的人，只需要模仿的本能，而不需要其他能力。",
+    "author": "John Stuart Mill",
+    "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-22"
+  },
+  {
+    "original": "Human nature is not a machine to be built after a model, and set to do exactly the work prescribed for it, but a tree, which requires to grow and develop itself on all sides, according to the tendency of the inward forces which make it a living thing.",
+    "english": "Human nature is not a machine to be built after a model, and set to do exactly the work prescribed for it, but a tree, which requires to grow and develop itself on all sides, according to the tendency of the inward forces which make it a living thing.",
+    "chinese": "人性不是按照模型制造的机器，按规定完成工作，而是一棵树，需要根据内在力量的倾向在各方面生长和发展。",
+    "author": "John Stuart Mill",
+    "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-22"
+  },
+  {
+    "original": "A person whose desires and impulses are his own--are the expression of his own nature, as it has been developed and modified by his own culture--is said to have a character.",
+    "english": "A person whose desires and impulses are his own--are the expression of his own nature, as it has been developed and modified by his own culture--is said to have a character.",
+    "chinese": "一个人的欲望和冲动是他自己的，是他自身本性经过自身文化发展和修正的表现，这样的人被称为有个性。",
+    "author": "John Stuart Mill",
+    "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-22"
   }
 ]
