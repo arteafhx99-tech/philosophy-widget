@@ -1,15 +1,15 @@
 {
-  "original": "Desire of Knowledge, and Arts of Peace, enclineth men to obey a common Power: For such Desire, containeth a desire of leasure; and consequently protection from some other Power than their own.",
-  "english": "Desire of Knowledge, and Arts of Peace, enclineth men to obey a common Power: For such Desire, containeth a desire of leasure; and consequently protection from some other Power than their own.",
-  "chinese": "对知识和和平艺术的渴望使人们倾向于服从共同的权力：因为这种渴望包含对闲暇的渴望，因此希望得到除自身以外的某种权力的保护。",
-  "author": "Thomas Hobbes",
-  "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
-  "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+  "original": "The Socratic dialectics, so magnificently exemplified in the dialogues of Plato, were a contrivance of this description.",
+  "english": "The Socratic dialectics, so magnificently exemplified in the dialogues of Plato, were a contrivance of this description.",
+  "chinese": "苏格拉底辩证法，在柏拉图的对话录中得到了极佳的体现，正是这种性质的设计。",
+  "author": "John Stuart Mill",
+  "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+  "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "霍布斯在《利维坦》中强调，人的“对知识和和平艺术的渴望”并非孤立存在，而深刻关联着对“闲暇”的渴望。这种闲暇意味着免于战争和冲突的自由时间，而实现这一目标需要服从一个超越个人的“共同权力”，即国家主权。这里的“共同权力”本质上是为保障个体安全和社会秩序而设立的权威，其存在是为了防止个体之间的无休止斗争。对这一段的误读可能在于将“服从共同权力”简单理解为权威的盲从，而忽视了霍布斯论述中权威是对人类自利本性的合理回应，是实现知识追求和社会和平的必要条件。因此，这句话揭示了霍布斯政治哲学中国家主权的正当性根基—即来源于人们对和平生活与文化发展的共同需求。",
+  "note": "此处约翰·斯图尔特·密尔对苏格拉底辩证法的评价，体现了他对古希腊哲学传统的理解及其方法论价值的肯定。密尔指出，苏格拉底辩证法是“这种性质的设计”，暗示其作为一种探究真理的工具，通过对话揭露矛盾，促进认知的进步。在思想语境上，密尔作为自由主义思想家，强调理性与辩论的作用，苏格拉底辩证法被视为理性交流、思想自由及批判精神的典范。然而，可能的误读在于将苏格拉底辩证法简单理解为技巧性的争辩工具，而忽视了其通过探问寻求真理的本质及伦理追求。密尔的描述提醒我们关注辩证法作为思想设计的系统性和方法性质，而非仅仅是对话形式上的呈现。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-11-11",
-  "updated_at": "2026-12-22T09:58:12.049956+08:00",
-  "slot": "2026-12-22-morning",
-  "note_generated_at": "2026-12-22T09:58:12.049956+08:00"
+  "verified_at": "2026-12-18",
+  "updated_at": "2026-12-22T19:10:16.434420+08:00",
+  "slot": "2026-12-22-evening",
+  "note_generated_at": "2026-12-22T19:10:16.434420+08:00"
 }
