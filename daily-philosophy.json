@@ -1,15 +1,15 @@
 {
-  "original": "Thus this sort of self-evidence is an absolute guarantee of truth.",
-  "english": "Thus this sort of self-evidence is an absolute guarantee of truth.",
-  "chinese": "因此，这种自明性是对真理的绝对保证。",
+  "original": "All knowledge, we find, must be built up upon our instinctive beliefs, and if these are rejected, nothing is left.",
+  "english": "All knowledge, we find, must be built up upon our instinctive beliefs, and if these are rejected, nothing is left.",
+  "chinese": "我们发现，所有知识必须建立在我们的本能信念之上，如果这些信念被否定，那么就一无所有。",
   "author": "Bertrand Russell",
   "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
   "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "罗素在《哲学问题》中提到“这种自明性是对真理的绝对保证”，反映了他对部分哲学命题直接显现真理性的认可。但需注意，罗素并非主张所有知识都基于自明真理，而是强调某些基本原则或公理具有无须证明的显而易见性，从而为后续推理提供坚实基础。在哲学语境中，自明性往往被视为认识论的起点，但并非完全免于批评，因其容易被误解为盲目断定，忽视经验或逻辑检验的重要性。罗素此处的观点需结合他对逻辑分析和经验验证的整体态度理解，避免将“自明性”等同于无条件的真理保障，从而导致对哲学探讨方法的误读。",
+  "note": "罗素在《哲学问题》中指出，知识的基础依赖于我们的一些本能信念，即未经推理即可接受的基本信念。这体现了他对知识结构的层次性理解：理性推理和经验观察都必须依托于某些不可或缺的基础，才能构成完整的知识体系。若完全否定这些本能信念，理性便失去了立足点，知识体系便无从构建。这一观点反驳了彻底怀疑主义和经验主义中试图完全通过感官或理性推翻一切基本信念的立场，强调了哲学反思时基础假设的不可避免性。误读可能发生在将“本能信念”理解为盲目或不加审视的偏见，事实上罗素强调的是理性知识的根基，而非对所有直觉的无条件接受。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-12-08",
-  "updated_at": "2026-12-23T08:11:47.224107+08:00",
-  "slot": "2026-12-23-morning",
-  "note_generated_at": "2026-12-23T08:11:47.224107+08:00"
+  "verified_at": "2026-12-12",
+  "updated_at": "2026-12-23T19:16:26.183542+08:00",
+  "slot": "2026-12-23-evening",
+  "note_generated_at": "2026-12-23T19:16:26.183542+08:00"
 }
