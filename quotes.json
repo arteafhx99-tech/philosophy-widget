@@ -1641,5 +1641,70 @@
     "verified": true,
     "verification_method": "exact_match_to_retrieved_public_domain_text",
     "verified_at": "2026-12-22"
+  },
+  {
+    "original": "The question truly stated is, By What Authority They Are Made Law.",
+    "english": "The question truly stated is, By What Authority They Are Made Law.",
+    "chinese": "真正的问题是，这些（经文）以何种权威成为法律。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-23"
+  },
+  {
+    "original": "If they be made Law by God himselfe, they are of the nature of written Law, which are Laws to them only to whom God hath so sufficiently published them, as no man can excuse himself, by saying, he know not they were his.",
+    "english": "If they be made Law by God himselfe, they are of the nature of written Law, which are Laws to them only to whom God hath so sufficiently published them, as no man can excuse himself, by saying, he know not they were his.",
+    "chinese": "如果它们是由上帝亲自制定的法律，则属于书面法律的性质，只对那些上帝已充分启示的人有效，没人能以不知情为借口。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-23"
+  },
+  {
+    "original": "The statement made is about 'couple', the universal, and not about this or that couple.",
+    "english": "The statement made is about 'couple', the universal, and not about this or that couple.",
+    "chinese": "所陈述的是关于“对偶”，即普遍性，而非关于这个或那个具体的对偶。",
+    "author": "Bertrand Russell",
+    "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
+    "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-23"
+  },
+  {
+    "original": "It is not by wearing down into uniformity all that is individual in themselves, but by cultivating it and calling it forth, within the limits imposed by the rights and interests of others, that human beings become a noble and beautiful object of contemplation;",
+    "english": "It is not by wearing down into uniformity all that is individual in themselves, but by cultivating it and calling it forth, within the limits imposed by the rights and interests of others, that human beings become a noble and beautiful object of contemplation;",
+    "chinese": "人类成为值得高尚而美丽观赏的对象，不是通过磨灭他们自身的个性使之趋于统一，而是在不侵犯他人权利和利益的限制内培养并激发个性。",
+    "author": "John Stuart Mill",
+    "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-23"
+  },
+  {
+    "original": "In proportion to the development of his individuality, each person becomes more valuable to himself, and is therefore capable of being more valuable to others.",
+    "english": "In proportion to the development of his individuality, each person becomes more valuable to himself, and is therefore capable of being more valuable to others.",
+    "chinese": "随着个性的发展，每个人对自己变得更有价值，因此也更有能力对他人有价值。",
+    "author": "John Stuart Mill",
+    "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-23"
   }
 ]
