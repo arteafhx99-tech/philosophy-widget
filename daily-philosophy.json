@@ -1,15 +1,15 @@
 {
-  "original": "Our merely social intolerance kills no one, roots out no opinions, but induces men to disguise them, or to abstain from any active effort for their diffusion.",
-  "english": "Our merely social intolerance kills no one, roots out no opinions, but induces men to disguise them, or to abstain from any active effort for their diffusion.",
-  "chinese": "我们仅仅的社会不宽容不杀人，不根除任何观点，但促使人们掩饰观点，或避免积极传播这些观点。",
-  "author": "John Stuart Mill",
-  "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
-  "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+  "original": "The relation of resemblance, therefore, must be a true universal.",
+  "english": "The relation of resemblance, therefore, must be a true universal.",
+  "chinese": "因此，相似关系必须是真正的普遍性。",
+  "author": "Bertrand Russell",
+  "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
+  "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "此句出自约翰·斯图尔特·密尔的《论自由》，反映了他对言论自由与社会容忍的深刻思考。密尔指出，社会层面的不宽容虽不至于直接剥夺生命或完全消灭观点，但却通过社会压力迫使个体隐藏真实想法，或放弃积极传播观点的努力。这揭示了言论自由不唯法规保护，社会环境的宽容度同样关键。密尔的这一观点强调了自由表达的微妙性：即使无形的社会压制也会引发自我审查，抑制公共思想的多样性和活力。误读常见于将“不杀人，不根除观点”等同于言论自由完全实现，忽视了社会规范和心理机制的隐性约束。密尔提醒我们，真正的自由不仅是法律允许，更在于社会氛围中思想的自由流动。",
+  "note": "拉塞尔在《哲学问题》中提出“相似关系必须是真正的普遍性”这一观点，反映了他对于普遍性和关系本体论的深刻思考。在哲学传统中，普遍性往往指某种存在于多个个别事物之上的共同特征，而相似关系本身作为一种联系，不仅是事物间共有属性的表现，更是一种独立存在的普遍性质。拉塞尔强调相似关系为“真正的普遍性”，意指其具有超越具体事物的抽象性和普适性，这与经验主义强调直接感知具体事物的立场形成对比。误读此处可能在于将相似关系仅视为主观认知的产物，而忽视了拉塞尔试图确立一种客观关系实体的哲学企图，即普遍性不仅存在于思想中，更存在于现实结构之中。此见解对当代形而上学中关于关系的本体地位提供了重要参考。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-12-16",
-  "updated_at": "2026-12-24T07:57:43.252529+08:00",
-  "slot": "2026-12-24-morning",
-  "note_generated_at": "2026-12-24T07:57:43.252529+08:00"
+  "verified_at": "2026-11-12",
+  "updated_at": "2026-12-24T19:14:57.180315+08:00",
+  "slot": "2026-12-24-evening",
+  "note_generated_at": "2026-12-24T19:14:57.180315+08:00"
 }
