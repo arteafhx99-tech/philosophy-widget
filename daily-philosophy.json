@@ -1,15 +1,15 @@
 {
-  "original": "The relation of resemblance, therefore, must be a true universal.",
-  "english": "The relation of resemblance, therefore, must be a true universal.",
-  "chinese": "因此，相似关系必须是真正的普遍性。",
-  "author": "Bertrand Russell",
-  "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
-  "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+  "original": "That which taketh away the reputation of Wisedome, in him that formeth a Religion, or addeth to it when it is allready formed, is the enjoyning of a beliefe of contradictories",
+  "english": "That which taketh away the reputation of Wisedome, in him that formeth a Religion, or addeth to it when it is allready formed, is the enjoyning of a beliefe of contradictories",
+  "chinese": "剥夺智慧声誉的是在形成宗教或对已形成的宗教添加内容时，强制信仰矛盾的信条。",
+  "author": "Thomas Hobbes",
+  "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+  "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "拉塞尔在《哲学问题》中提出“相似关系必须是真正的普遍性”这一观点，反映了他对于普遍性和关系本体论的深刻思考。在哲学传统中，普遍性往往指某种存在于多个个别事物之上的共同特征，而相似关系本身作为一种联系，不仅是事物间共有属性的表现，更是一种独立存在的普遍性质。拉塞尔强调相似关系为“真正的普遍性”，意指其具有超越具体事物的抽象性和普适性，这与经验主义强调直接感知具体事物的立场形成对比。误读此处可能在于将相似关系仅视为主观认知的产物，而忽视了拉塞尔试图确立一种客观关系实体的哲学企图，即普遍性不仅存在于思想中，更存在于现实结构之中。此见解对当代形而上学中关于关系的本体地位提供了重要参考。",
+  "note": "霍布斯在《利维坦》中指出，宗教创立者或修正者若强制信徒接受自相矛盾的信条，便损害了智慧的声誉。这句话体现了他理性主义对宗教教义的批判态度，强调信仰应当符合逻辑一致性。霍布斯主张理性和经验为知识的基础，认为宗教不应违背理性原则，否则将导致信仰混乱和社会不稳。值得注意的是，将宗教信条视为完全理性且无矛盾，可能忽略宗教信仰在情感、象征和超验维度的复杂性。因此，若将霍布斯的观点简单解读为宗教信仰必须取消所有矛盾，可能会误读其意，忽视宗教信仰与理性之间的张力及其社会政治背景。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-11-12",
-  "updated_at": "2026-12-24T19:14:57.180315+08:00",
-  "slot": "2026-12-24-evening",
-  "note_generated_at": "2026-12-24T19:14:57.180315+08:00"
+  "verified_at": "2026-11-14",
+  "updated_at": "2026-12-25T01:07:27.791416+08:00",
+  "slot": "2026-12-25-morning",
+  "note_generated_at": "2026-12-25T01:07:27.791416+08:00"
 }
