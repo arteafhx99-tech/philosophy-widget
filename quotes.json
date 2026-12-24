@@ -1706,5 +1706,70 @@
     "verified": true,
     "verification_method": "exact_match_to_retrieved_public_domain_text",
     "verified_at": "2026-12-23"
+  },
+  {
+    "original": "Self-evidence, however, is not confined to those among general principles which are incapable of proof.",
+    "english": "Self-evidence, however, is not confined to those among general principles which are incapable of proof.",
+    "chinese": "然而，自明性并不限于那些无法被证明的一般原则。",
+    "author": "Bertrand Russell",
+    "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
+    "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-24"
+  },
+  {
+    "original": "Precisely because the tyranny of opinion is such as to make eccentricity a reproach, it is desirable, in order to break through that tyranny, that people should be eccentric.",
+    "english": "Precisely because the tyranny of opinion is such as to make eccentricity a reproach, it is desirable, in order to break through that tyranny, that people should be eccentric.",
+    "chinese": "正因为舆论的暴政使古怪成为一种责难，为了打破这种暴政，人们应该表现出古怪，这是值得的。",
+    "author": "John Stuart Mill",
+    "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-24"
+  },
+  {
+    "original": "There is no reason that all human existences should be constructed on some one, or some small number of patterns.",
+    "english": "There is no reason that all human existences should be constructed on some one, or some small number of patterns.",
+    "chinese": "没有理由所有人的存在都应建立在某一种或少数几种模式之上。",
+    "author": "John Stuart Mill",
+    "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-24"
+  },
+  {
+    "original": "Human beings are not like sheep; and even sheep are not undistinguishably alike.",
+    "english": "Human beings are not like sheep; and even sheep are not undistinguishably alike.",
+    "chinese": "人类不像羊群；即使是羊也不是完全相同的。",
+    "author": "John Stuart Mill",
+    "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-24"
+  },
+  {
+    "original": "The Word Body, in the most generall acceptation, signifieth that which filleth, or occupyeth some certain room, or imagined place; and dependeth not on the imagination, but is a reall part of that we call the Universe.",
+    "english": "The Word Body, in the most generall acceptation, signifieth that which filleth, or occupyeth some certain room, or imagined place; and dependeth not on the imagination, but is a reall part of that we call the Universe.",
+    "chinese": "“身体”一词在最一般的意义上，指的是填充或占据某个特定空间或想象中的地方的东西；它不依赖于想象，而是我们称之为宇宙的真实部分。",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-24"
   }
 ]
