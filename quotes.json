@@ -1771,5 +1771,70 @@
     "verified": true,
     "verification_method": "exact_match_to_retrieved_public_domain_text",
     "verified_at": "2026-12-24"
+  },
+  {
+    "original": "Europe is, in my judgment, wholly indebted to this plurality of paths for its progressive and many-sided development.",
+    "english": "Europe is, in my judgment, wholly indebted to this plurality of paths for its progressive and many-sided development.",
+    "chinese": "在我看来，欧洲完全依赖于这种多样化的道路，才得以实现其进步和多方面的发展。",
+    "author": "John Stuart Mill",
+    "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-25"
+  },
+  {
+    "original": "The combination of all these causes forms so great a mass of influences hostile to Individuality, that it is not easy to see how it can stand its ground.",
+    "english": "The combination of all these causes forms so great a mass of influences hostile to Individuality, that it is not easy to see how it can stand its ground.",
+    "chinese": "所有这些原因的结合形成了对个性极为敌对的巨大影响力，难以看出个性如何能够站稳脚跟。",
+    "author": "John Stuart Mill",
+    "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-25"
+  },
+  {
+    "original": "If the claims of Individuality are ever to be asserted, the time is now, while much is still wanting to complete the enforced assimilation.",
+    "english": "If the claims of Individuality are ever to be asserted, the time is now, while much is still wanting to complete the enforced assimilation.",
+    "chinese": "如果个性的主张要被维护，时机就是现在，因为强制同化尚未完成。",
+    "author": "John Stuart Mill",
+    "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-25"
+  },
+  {
+    "original": "As soon as any part of a person's conduct affects prejudicially the interests of others, society has jurisdiction over it, and the question whether the general welfare will or will not be promoted by interfering with it, becomes open to discussion.",
+    "english": "As soon as any part of a person's conduct affects prejudicially the interests of others, society has jurisdiction over it, and the question whether the general welfare will or will not be promoted by interfering with it, becomes open to discussion.",
+    "chinese": "一旦一个人的行为对他人的利益造成不利影响，社会就对此拥有管辖权，是否干预以促进公共福利的问题就可以被讨论。",
+    "author": "John Stuart Mill",
+    "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-25"
+  },
+  {
+    "original": "Angel What By the name of ANGEL, is signified generally, a Messenger; and most often, a Messenger of God",
+    "english": "Angel What By the name of ANGEL, is signified generally, a Messenger; and most often, a Messenger of God",
+    "chinese": "天使这个名字通常表示使者；而且多指神的使者",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-25"
   }
 ]

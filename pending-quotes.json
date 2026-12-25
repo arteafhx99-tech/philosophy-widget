@@ -448,5 +448,14 @@
     "status": "needs_review",
     "reason": "Exact quotation not found in retrieved text",
     "discovered_at": "2026-12-24"
+  },
+  {
+    "original": "The modern régime of public opinion is, in an unorganised form, what the Chinese educational and political systems are in an organised; and unless individuality shall be able successfully to assert itself against this yoke, Europe, notwithstanding its noble antecedents and its professed Christianity, will tend to become another China.",
+    "author": "John Stuart Mill",
+    "source": "On Liberty",
+    "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+    "status": "needs_review",
+    "reason": "Exact quotation not found in retrieved text",
+    "discovered_at": "2026-12-25"
   }
 ]
