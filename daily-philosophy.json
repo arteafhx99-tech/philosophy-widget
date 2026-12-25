@@ -1,15 +1,15 @@
 {
-  "original": "That which taketh away the reputation of Wisedome, in him that formeth a Religion, or addeth to it when it is allready formed, is the enjoyning of a beliefe of contradictories",
-  "english": "That which taketh away the reputation of Wisedome, in him that formeth a Religion, or addeth to it when it is allready formed, is the enjoyning of a beliefe of contradictories",
-  "chinese": "剥夺智慧声誉的是在形成宗教或对已形成的宗教添加内容时，强制信仰矛盾的信条。",
+  "original": "For he that Exhorteth, doth not deduce the consequences of what he adviseth to be done, and tye himselfe therein to the rigour of true reasoning; but encourages him he Counselleth, to Action",
+  "english": "For he that Exhorteth, doth not deduce the consequences of what he adviseth to be done, and tye himselfe therein to the rigour of true reasoning; but encourages him he Counselleth, to Action",
+  "chinese": "因为劝告者并不推导他所建议行动的后果，也不将自己束缚于严格的推理，而是鼓励被劝告者采取行动。",
   "author": "Thomas Hobbes",
   "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
   "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "霍布斯在《利维坦》中指出，宗教创立者或后续附加者若强制信徒接受自相矛盾的信条，便会损害理性的声誉。这里体现了霍布斯对理性的高度重视，他认为智慧的核心在于逻辑一致性，而宗教若违背这一原则，就会削弱其合理性和说服力。此处的思想语境是17世纪理性主义和宗教改革背景下对宗教权威的批判，强调理性与信仰的协调。然而，若将此理解为完全否定宗教信仰的合理性，恐陷入误读。霍布斯并非全盘否定宗教，而是反对宗教教义中的不合理矛盾，倡导宗教应服从理性规范，避免教义上的自相矛盾导致信徒的混乱与迷失。",
+  "note": "霍布斯在《利维坦》中提出的这段话，强调了“劝告者”与“理性推理者”之间的区别。劝告者并非严格从逻辑上演绎其建议的后果，而是直接激励被劝告者去采取行动。这体现出霍布斯政治哲学中对实际行动的重视，认为理性的推演虽重要，但在政治实践或社会行为中，决策者常常需要在有限时间和信息条件下进行迅速的行动选择。误读此处易将“劝告”简单等同于理性推理，忽略了霍布斯对行动动力和现实政治敏感性的洞察，即劝告更多是激发行动的动力而非纯粹理性论证。此话也反映了他对人性及社会契约心理的认识，暗示人类行为不完全依赖严密的理性思考，而是在情绪和动力驱动下展开。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-11-14",
-  "updated_at": "2026-12-25T07:55:47.167576+08:00",
-  "slot": "2026-12-25-morning",
-  "note_generated_at": "2026-12-25T07:55:47.167576+08:00"
+  "verified_at": "2026-12-04",
+  "updated_at": "2026-12-25T19:24:02.174065+08:00",
+  "slot": "2026-12-25-evening",
+  "note_generated_at": "2026-12-25T19:24:02.174065+08:00"
 }
