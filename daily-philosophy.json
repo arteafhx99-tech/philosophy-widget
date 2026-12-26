@@ -1,15 +1,15 @@
 {
-  "original": "To be Honoured, loved, or feared of many, is Honourable; as arguments of Power.",
-  "english": "To be Honoured, loved, or feared of many, is Honourable; as arguments of Power.",
-  "chinese": "被许多人尊敬、爱戴或畏惧，是可敬的；因为这些都是权力的表现。",
-  "author": "Thomas Hobbes",
-  "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
-  "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+  "original": "Truth, in the great practical concerns of life, is so much a question of the reconciling and combining of opposites, that very few have minds sufficiently capacious and impartial to make the adjustment with an approach to correctness, and it has to be made by the rough process of a struggle between combatants fighting under hostile banners.",
+  "english": "Truth, in the great practical concerns of life, is so much a question of the reconciling and combining of opposites, that very few have minds sufficiently capacious and impartial to make the adjustment with an approach to correctness, and it has to be made by the rough process of a struggle between combatants fighting under hostile banners.",
+  "chinese": "生活中重大实际问题的真理在很大程度上是对立面的调和与结合问题，极少有人拥有足够宽广和公正的心智来接近正确地做出调整，这只能通过敌对阵营间激烈斗争的粗糙过程完成。",
+  "author": "John Stuart Mill",
+  "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+  "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "霍布斯在《利维坦》中指出，被许多人尊敬、爱戴或畏惧，皆可视为“可敬”的表现，因其体现了权力的存在和作用。这一论断反映了霍布斯对权力本质的理解，即权力不仅源于形式上的统治地位，更在于他人对统治者的态度和反应：尊敬、爱戴和畏惧均体现了对权威的认可或服从。这里的“荣誉”并非传统意义上的道德褒奖，而是一种权力的“符号”，是权力影响力的表现。这有助于澄清可能的误读，即误将霍布斯关于“荣誉”的描述解读为单纯的个人美德或道德价值，而忽视其深刻的政治权力语境。霍布斯强调的是权力的社会基础和表现形式，进而体现了他对社会秩序与人性的基本判断。",
+  "note": "此段论述体现了密尔对真理本质的辩证理解，强调真理往往存在于对立观点的调和之中，而非单一绝对的陈述。密尔认为，真正公正的认知需要心智的宽广与中立，但在人类社会实践中，完全理性的调和极为罕见，真理的形成常常是通过激烈的思想冲突、利益对立中孕育而成。这里可能涉及对公民自由与多元观点共存的哲学关注，呼吁对抗性的言论与思想斗争在社会进步中的积极作用。误读可能出现在将“敌对阵营”视为不可避免的敌人对立，而忽视了这种斗争背后促进观点碰撞与真理彰显的正面意义。密尔此处提示，真理非凭一己之见可得，而是通过多方激辩、持续磨合实现的成果。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-11-10",
-  "updated_at": "2026-12-26T07:42:50.110849+08:00",
-  "slot": "2026-12-26-morning",
-  "note_generated_at": "2026-12-26T07:42:50.110849+08:00"
+  "verified_at": "2026-12-19",
+  "updated_at": "2026-12-26T18:51:43.110794+08:00",
+  "slot": "2026-12-26-evening",
+  "note_generated_at": "2026-12-26T18:51:43.110794+08:00"
 }
