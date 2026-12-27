@@ -457,5 +457,32 @@
     "status": "needs_review",
     "reason": "Exact quotation not found in retrieved text",
     "discovered_at": "2026-12-25"
+  },
+  {
+    "original": "What makes a belief true is a fact, and this fact does not (except in exceptional cases) in any way involve the mind of the person who has the belief.",
+    "author": "Bertrand Russell",
+    "source": "The Problems of Philosophy",
+    "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "status": "needs_review",
+    "reason": "Exact quotation not found in retrieved text",
+    "discovered_at": "2026-12-27"
+  },
+  {
+    "original": "A true belief is not knowledge when it is deduced from a false belief.",
+    "author": "Bertrand Russell",
+    "source": "The Problems of Philosophy",
+    "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "status": "needs_review",
+    "reason": "Exact quotation not found in retrieved text",
+    "discovered_at": "2026-12-27"
+  },
+  {
+    "original": "Derivative knowledge is what is validly deduced from premisses known intuitively.",
+    "author": "Bertrand Russell",
+    "source": "The Problems of Philosophy",
+    "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+    "status": "needs_review",
+    "reason": "Exact quotation not found in retrieved text",
+    "discovered_at": "2026-12-27"
   }
 ]
