@@ -1,15 +1,15 @@
 {
-  "original": "Where there is a tacit convention that principles are not to be disputed; where the discussion of the greatest questions which can occupy humanity is considered to be closed, we cannot hope to find that generally high scale of mental activity which has made some periods of history so remarkable.",
-  "english": "Where there is a tacit convention that principles are not to be disputed; where the discussion of the greatest questions which can occupy humanity is considered to be closed, we cannot hope to find that generally high scale of mental activity which has made some periods of history so remarkable.",
-  "chinese": "当存在不容争议原则的默认约定；当被认为人类最重大问题的讨论已结束时，我们无法期望出现那种使某些历史时期如此卓越的普遍高水平的精神活动。",
-  "author": "John Stuart Mill",
-  "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
-  "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+  "original": "Thus all truths involve universals, and all knowledge of truths involves acquaintance with universals.",
+  "english": "Thus all truths involve universals, and all knowledge of truths involves acquaintance with universals.",
+  "chinese": "因此，所有真理都涉及普遍性，所有对真理的认识都涉及对普遍性的认识。",
+  "author": "Bertrand Russell",
+  "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
+  "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "约翰·斯图亚特·密尔在此强调思想自由的重要性，指出若一个社会默契地规定某些原则不容质疑，或者将人类最深刻的问题视为已终结的讨论，那么该社会的精神活跃度必然受限，难以达到历史上一些辉煌时代的高度。这一论述植根于密尔对于自由论述及批判精神的主张，认为开放的辩论是推动智慧进步的关键。必须注意的是，密尔并非鼓励无底线的怀疑，而是在强调合理讨论空间的维护。若误读为对一切权威的全盘否定，则偏离其核心意图，即保护从根本性原则到最终结论的自由探讨，避免因禁锢思想而陷入停滞与僵化。",
+  "note": "罗素在《哲学问题》中指出“所有真理都涉及普遍性，所有对真理的认识都涉及对普遍性的认识”，反映了他对普遍与特殊关系的重视。普遍性（universals）指的是那些在多个具体事物中重复出现的共同特征或本质属性，在认识论中被视为真理认知的基础。罗素认为，真理不仅仅是对单一具体实例的描述，而是涉及到背后的共性与规律，因此任何对真理的了解都必须触及这些普遍性内容。这一观点承接了传统形而上学对“普遍问题”的探讨，试图解释如何通过普遍性来认识和表达世界。然而，若将罗素的论断简单理解为所有真理形式均为抽象范畴，可能忽视他对经验观察与逻辑推理结合的复杂分析，以及他对普遍性对象存在形式的具体区分，从而导致对其哲学体系的表面化误读。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-12-16",
-  "updated_at": "2026-12-27T18:59:42.945277+08:00",
-  "slot": "2026-12-27-evening",
-  "note_generated_at": "2026-12-27T18:59:42.945277+08:00"
+  "verified_at": "2026-11-12",
+  "updated_at": "2026-12-28T00:51:45.545501+08:00",
+  "slot": "2026-12-28-morning",
+  "note_generated_at": "2026-12-28T00:51:45.545501+08:00"
 }
