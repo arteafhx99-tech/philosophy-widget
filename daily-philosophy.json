@@ -1,15 +1,15 @@
 {
-  "original": "Honourable is whatsoever possession, action, or quality, is an argument and signe of Power.",
-  "english": "Honourable is whatsoever possession, action, or quality, is an argument and signe of Power.",
-  "chinese": "凡是作为权力的论据和标志的所有物、行动或品质都是可敬的。",
+  "original": "Law in generall, is not Counsell, but Command; nor a Command of any man to any man; but only of him, whose Command is addressed to one formerly obliged to obey him.",
+  "english": "Law in generall, is not Counsell, but Command; nor a Command of any man to any man; but only of him, whose Command is addressed to one formerly obliged to obey him.",
+  "chinese": "法律总体上不是建议，而是命令；且不是任何人对任何人的命令，而仅是对先前有义务服从者的命令。",
   "author": "Thomas Hobbes",
   "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
   "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "这段话出自霍布斯的《利维坦》，揭示了他对“尊贵”（honourable）概念的独特理解。在霍布斯看来，尊贵不基于传统的道德评价，而是与权力密切关联。换言之，凡是能显示或支持权力的东西，无论是物质占有、行为还是品质，都被视为“可敬的”。这一立场置于霍布斯整体政治哲学框架中，即权力是维持社会秩序和个人安全的根本，其标志自然成为人的尊严和地位的衡量标准。可能的误读是将“尊贵”视为一种独立的道德价值，而忽视其根源于权力的社会效果；霍布斯强调的是权力作为事实基础的现实主义视角，而非理想主义的道德评价。因此，理解这句话需置于权力政治结构和人性本能的语境中，避免将“尊贵”从权力关系中抽离解读。",
+  "note": "霍布斯在《利维坦》中提出的这段论述，体现了他关于法律本质的权威主义理解。霍布斯区分了“建议”和“命令”，强调法律的核心是主权者对臣属的命令，这一命令的有效性建立在被命令者先天或约定的服从义务之上。这里的“命令”非指任意个人间的指令，而是指由拥有合法权威的主体发出的规范，反映出他对主权不可分割且绝对服从的强调。误解该句常见于将法律简单理解为普遍指导，而忽视了法律作为权威意志的强制性质及其社会契约背景。霍布斯的观点揭示了法律与权力的不可分割性，体现了他对政治秩序基础的深刻洞察。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-11-10",
-  "updated_at": "2026-12-28T20:53:11.468470+08:00",
-  "slot": "2026-12-28-evening",
-  "note_generated_at": "2026-12-28T20:53:11.468470+08:00"
+  "verified_at": "2026-12-05",
+  "updated_at": "2026-12-29T04:41:15.341330+08:00",
+  "slot": "2026-12-29-morning",
+  "note_generated_at": "2026-12-29T04:41:15.341330+08:00"
 }
