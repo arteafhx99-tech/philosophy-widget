@@ -1,15 +1,15 @@
 {
-  "original": "Thus all truths involve universals, and all knowledge of truths involves acquaintance with universals.",
-  "english": "Thus all truths involve universals, and all knowledge of truths involves acquaintance with universals.",
-  "chinese": "因此，所有真理都涉及普遍性，所有对真理的认识都涉及对普遍性的认识。",
-  "author": "Bertrand Russell",
-  "source": "The Problems of Philosophy (Project Gutenberg, gutenberg-5827)",
-  "source_url": "https://www.gutenberg.org/cache/epub/5827/pg5827.txt",
+  "original": "Honourable is whatsoever possession, action, or quality, is an argument and signe of Power.",
+  "english": "Honourable is whatsoever possession, action, or quality, is an argument and signe of Power.",
+  "chinese": "凡是作为权力的论据和标志的所有物、行动或品质都是可敬的。",
+  "author": "Thomas Hobbes",
+  "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+  "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "罗素在《哲学问题》中指出“所有真理都涉及普遍性，所有对真理的认识都涉及对普遍性的认识”，体现了他对普遍性（universals）重要性的强调。普遍性在哲学中指那些不依赖于单一事物存在的共同属性或概念，如“红色”或“正义”等。罗素认为，真理并非孤立个别事实，而是基于这些普遍性质或规律的体现，这与他逻辑实证主义和分析哲学的传统密切相关。误读时，可能将“普遍性”简单理解为抽象的、脱离现实的理念，而忽视罗素强调的是普遍性在知识结构中的根本地位，是知识获得和逻辑推理不可或缺的条件。理解此语境，有助于把握罗素哲学中真理的客观性和知识的普遍有效性。",
+  "note": "这段话出自霍布斯的《利维坦》，揭示了他对“尊贵”（honourable）概念的独特理解。在霍布斯看来，尊贵不基于传统的道德评价，而是与权力密切关联。换言之，凡是能显示或支持权力的东西，无论是物质占有、行为还是品质，都被视为“可敬的”。这一立场置于霍布斯整体政治哲学框架中，即权力是维持社会秩序和个人安全的根本，其标志自然成为人的尊严和地位的衡量标准。可能的误读是将“尊贵”视为一种独立的道德价值，而忽视其根源于权力的社会效果；霍布斯强调的是权力作为事实基础的现实主义视角，而非理想主义的道德评价。因此，理解这句话需置于权力政治结构和人性本能的语境中，避免将“尊贵”从权力关系中抽离解读。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-11-12",
-  "updated_at": "2026-12-28T07:30:32.871697+08:00",
-  "slot": "2026-12-28-morning",
-  "note_generated_at": "2026-12-28T07:30:32.871697+08:00"
+  "verified_at": "2026-11-10",
+  "updated_at": "2026-12-28T20:53:11.468470+08:00",
+  "slot": "2026-12-28-evening",
+  "note_generated_at": "2026-12-28T20:53:11.468470+08:00"
 }
