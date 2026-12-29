@@ -1,15 +1,15 @@
 {
-  "original": "Law in generall, is not Counsell, but Command; nor a Command of any man to any man; but only of him, whose Command is addressed to one formerly obliged to obey him.",
-  "english": "Law in generall, is not Counsell, but Command; nor a Command of any man to any man; but only of him, whose Command is addressed to one formerly obliged to obey him.",
-  "chinese": "法律总体上不是建议，而是命令；且不是任何人对任何人的命令，而仅是对先前有义务服从者的命令。",
-  "author": "Thomas Hobbes",
-  "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
-  "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+  "original": "Precisely because the tyranny of opinion is such as to make eccentricity a reproach, it is desirable, in order to break through that tyranny, that people should be eccentric.",
+  "english": "Precisely because the tyranny of opinion is such as to make eccentricity a reproach, it is desirable, in order to break through that tyranny, that people should be eccentric.",
+  "chinese": "正因为舆论的暴政使古怪成为一种责难，为了打破这种暴政，人们应该表现出古怪，这是值得的。",
+  "author": "John Stuart Mill",
+  "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
+  "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "霍布斯在此段论述中明确区分了法律与建议的本质差异，强调法律的实质是具有强制力的命令，而非单纯的意见或劝告。他进一步指出，法律命令必须来自于具有权威的人，对象是那些事先被确立有义务服从其权威的人。这反映了霍布斯对主权权威不可分割性和绝对服从的主张，契合其《利维坦》中关于社会契约与国家权力结构的理论背景。\n\n这一段话容易被误解为主权者的法律命令极权不可质疑，但霍布斯的核心在于服从的“先前义务”，即法律与服从是建立在社会契约和权威认同基础之上的，而非盲目服从个人意志。此外，将法律等同于命令避免了将法律视为道德或理性劝说的模糊，使法律具备了稳定的社会秩序功能。理解此处，需注意其政治哲学语境，尤其是对于文明社会中秩序与权威合法性的探讨。",
+  "note": "这段话出自约翰·斯图亚特·密尔的《论自由》，反映了他对个人自由与社会舆论关系的深刻思考。密尔指出，社会舆论如同一种“暴政”，通过对“古怪”行为的谴责限制了个体的自由表达和独立思考。正因如此，为了冲破这种舆论的束缚，倡导个体表现出“古怪”，即非主流、非从众的特质，是十分必要和有价值的。这里的“古怪”并非贬义，而是代表了一种对习俗和传统的质疑与挑战，是推动社会进步和思想多元化的重要力量。误读此段者可能忽视了密尔强调的“古怪”作为自由表达的象征意义，单纯将其理解为鼓励反社会行为或无理取闹，从而偏离了作者通过促进个体自由以对抗集体压迫的原意。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-12-05",
-  "updated_at": "2026-12-29T10:46:27.474874+08:00",
-  "slot": "2026-12-29-morning",
-  "note_generated_at": "2026-12-29T10:46:27.474874+08:00"
+  "verified_at": "2026-12-24",
+  "updated_at": "2026-12-29T20:07:42.968882+08:00",
+  "slot": "2026-12-29-evening",
+  "note_generated_at": "2026-12-29T20:07:42.968882+08:00"
 }
