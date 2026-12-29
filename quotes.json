@@ -1966,5 +1966,70 @@
     "verified": true,
     "verification_method": "exact_match_to_retrieved_public_domain_text",
     "verified_at": "2026-12-27"
+  },
+  {
+    "original": "Therefore we are to interpret Gods speaking to men immediately, for that way (whatsoever it be), by which God makes them understand his will",
+    "english": "Therefore we are to interpret Gods speaking to men immediately, for that way (whatsoever it be), by which God makes them understand his will",
+    "chinese": "因此，我们应当将上帝直接对人说话理解为那种方式（无论是什么），通过这种方式上帝使他们理解他的旨意",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "original": "To say God spake or appeared as he is in his own nature, is to deny his Infinitenesse, Invisibility, Incomprehensibility",
+    "english": "To say God spake or appeared as he is in his own nature, is to deny his Infinitenesse, Invisibility, Incomprehensibility",
+    "chinese": "说上帝以其本性发言或显现，就是否认他的无限性、隐形性和不可理解性",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "original": "When therefore a Prophet is said to speak in the Spirit, or by the Spirit of God, we are to understand no more, but that he speaks according to Gods will, declared by the supreme Prophet",
+    "english": "When therefore a Prophet is said to speak in the Spirit, or by the Spirit of God, we are to understand no more, but that he speaks according to Gods will, declared by the supreme Prophet",
+    "chinese": "因此，当说先知凭圣灵或上帝的灵说话时，我们应理解为他是按照最高先知所宣告的上帝旨意说话",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "original": "The words are these (Numb. 12. 6,7,8.) \"If there be a Prophet among you, I the Lord will make my self known to him in a Vision, and will speak unto him in a Dream",
+    "english": "The words are these (Numb. 12. 6,7,8.) \"If there be a Prophet among you, I the Lord will make my self known to him in a Vision, and will speak unto him in a Dream",
+    "chinese": "经文是这样的（民数记12:6-8）：“你们中若有先知，我耶和华必藉异象向他显现，藉梦与他说话",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-29"
+  },
+  {
+    "original": "And (Exod. 33. 11.) \"The Lord spake to Moses face to face, as a man speaketh to his friend",
+    "english": "And (Exod. 33. 11.) \"The Lord spake to Moses face to face, as a man speaketh to his friend",
+    "chinese": "并且（出埃及记33:11）“耶和华与摩西面对面说话，如同人与朋友说话",
+    "author": "Thomas Hobbes",
+    "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+    "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
+    "translation_note": "中文为AI工作译文，未经独立译本校勘",
+    "note": "原文已在所列公开文本中逐字匹配；中文译文及哲学语境仍需人工校订。",
+    "verified": true,
+    "verification_method": "exact_match_to_retrieved_public_domain_text",
+    "verified_at": "2026-12-29"
   }
 ]
