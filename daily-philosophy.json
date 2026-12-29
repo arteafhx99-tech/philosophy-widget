@@ -1,15 +1,15 @@
 {
-  "original": "Precisely because the tyranny of opinion is such as to make eccentricity a reproach, it is desirable, in order to break through that tyranny, that people should be eccentric.",
-  "english": "Precisely because the tyranny of opinion is such as to make eccentricity a reproach, it is desirable, in order to break through that tyranny, that people should be eccentric.",
-  "chinese": "正因为舆论的暴政使古怪成为一种责难，为了打破这种暴政，人们应该表现出古怪，这是值得的。",
-  "author": "John Stuart Mill",
-  "source": "On Liberty (Project Gutenberg, gutenberg-34901)",
-  "source_url": "https://www.gutenberg.org/cache/epub/34901/pg34901.txt",
+  "original": "For as Obedience is more acceptable to God than sacrifice; so also to set light by his Commandements, is the greatest of all contumelies.",
+  "english": "For as Obedience is more acceptable to God than sacrifice; so also to set light by his Commandements, is the greatest of all contumelies.",
+  "chinese": "因为服从比献祭更为上帝所喜悦；轻视他的诫命则是所有侮辱中最大的。",
+  "author": "Thomas Hobbes",
+  "source": "Leviathan (Project Gutenberg, gutenberg-3207)",
+  "source_url": "https://www.gutenberg.org/cache/epub/3207/pg3207.txt",
   "translation_note": "中文为AI工作译文，未经独立译本校勘",
-  "note": "这段话出自约翰·斯图亚特·密尔的《论自由》，反映了他对个人自由与社会舆论关系的深刻思考。密尔指出，社会舆论如同一种“暴政”，通过对“古怪”行为的谴责限制了个体的自由表达和独立思考。正因如此，为了冲破这种舆论的束缚，倡导个体表现出“古怪”，即非主流、非从众的特质，是十分必要和有价值的。这里的“古怪”并非贬义，而是代表了一种对习俗和传统的质疑与挑战，是推动社会进步和思想多元化的重要力量。误读此段者可能忽视了密尔强调的“古怪”作为自由表达的象征意义，单纯将其理解为鼓励反社会行为或无理取闹，从而偏离了作者通过促进个体自由以对抗集体压迫的原意。",
+  "note": "托马斯·霍布斯在《利维坦》中强调服从的价值，反映了其政治哲学中对权威和秩序的根本重视。这里引用上帝教义，阐明服从上帝诫命的重要性，实际上在隐喻对国家主权和法律的服从。霍布斯认为，服从是维持社会和平和稳定的基石，超越形式上的宗教仪式或牺牲，因此“服从比献祭更受上帝喜悦”。误读此处可能将其简单理解为宗教道德教条，而忽视了霍布斯试图通过道德服从来强化政治权威的意图。轻视诫命不仅是对宗教的亵渎，更是对社会契约和主权权威的蔑视，因而是“所有侮辱中最大”的。这句话体现了霍布斯反对无政府状态、强调权威合法性的核心思想。",
   "verification_method": "exact_match_to_retrieved_public_domain_text",
-  "verified_at": "2026-12-24",
-  "updated_at": "2026-12-29T20:07:42.968882+08:00",
-  "slot": "2026-12-29-evening",
-  "note_generated_at": "2026-12-29T20:07:42.968882+08:00"
+  "verified_at": "2026-12-20",
+  "updated_at": "2026-12-30T01:48:32.286239+08:00",
+  "slot": "2026-12-30-morning",
+  "note_generated_at": "2026-12-30T01:48:32.286239+08:00"
 }
